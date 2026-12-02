@@ -1,0 +1,913 @@
+[
+ {
+  "date": "2026-12-01",
+  "iso3": "USA",
+  "country": "United States",
+  "group": "global",
+  "headline": "US 10-year yields rise 22bp to 5.13% amid steady macroeconomic backdrop",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No relevant news headlines were reported for the United States over the last 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "The 10-year government bond yield rose 22bp since the last brief to reach a monthly average of 5.13% in October 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Annual all-items consumer price inflation stood at 3.7% in September 2026, alongside a BIS policy rate of 3.88% in October 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "IMF WEO forecasts project real GDP growth of 2.3% and a fiscal deficit of -8.5% of GDP for 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "Higher US Treasury yields typically tighten external financing conditions for emerging-market sovereigns, raising borrowing costs on hard-currency debt and pressuring EM currencies.",
+  "changes": [
+   "10-year government bond yield rose 22bp to 5.13% since the last brief (OECD, monthly average)."
+  ],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 2.3%",
+   "Real GDP growth 2027 (IMF WEO forecast): 2.3%",
+   "Inflation 2026 (IMF WEO forecast): 3.6%",
+   "Inflation 2027 (IMF WEO forecast): 2.8%",
+   "Govt debt 2026 (IMF WEO forecast): 126.8% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 128.7% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -8.5% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -7.8% of GDP",
+   "Current account 2026 (IMF WEO forecast): -3.9% of GDP",
+   "Current account 2027 (IMF WEO forecast): -3.8% of GDP",
+   "Policy rate (BIS, 2026-10): 3.88%",
+   "10-year government bond yield (OECD, monthly average, 2026-10): 5.13%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-09): 3.7%",
+   "Consumer prices, food, year-on-year (OECD, 2026-08): 2.2%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-08): 2.5%"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "monetary-policy",
+   "growth"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "DEU",
+  "country": "Germany",
+  "group": "global",
+  "headline": "German 10-year yield falls to 3.30% with no new headlines reported",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "There were no relevant news headlines reported for Germany in the last 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "Germany's 10-year government bond yield fell 12bp to a monthly average of 3.30% for November 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Headline consumer price inflation stood at 2.9% year-on-year in October 2026, while core inflation excluding food and energy was 2.3%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The policy rate stood at 2.50% in October 2026, with the euro trading at 0.9183 per USD on December 1.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "Lower German Bund yields marginally ease global financing benchmarks for emerging-market hard-currency issuers, though the lack of fresh macro catalysts leaves sentiment largely unchanged.",
+  "changes": [
+   "10-year government bond yield fell 12bp to 3.30% since the last brief (OECD, monthly average)."
+  ],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 1.3%",
+   "Real GDP growth 2027 (IMF WEO forecast): 1.1%",
+   "Inflation 2026 (IMF WEO forecast): 2.7%",
+   "Inflation 2027 (IMF WEO forecast): 3.1%",
+   "Govt debt 2026 (IMF WEO forecast): 64.6% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 66.9% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -4.3% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -4.6% of GDP",
+   "Current account 2026 (IMF WEO forecast): 4.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): 4.2% of GDP",
+   "Policy rate (BIS, 2026-10): 2.50%",
+   "EUR per USD (open.er-api.com, Tue, 01 Dec 2026): 0.9183",
+   "10-year government bond yield (OECD, monthly average, 2026-11): 3.30%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 2.9%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 0.2%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 2.3%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "financial-markets",
+   "inflation"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "FRA",
+  "country": "France",
+  "group": "global",
+  "headline": "No material headlines for France as 10-year yields hold at 4.89%",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "There were no relevant headlines reported for France over the past 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "The 10-year government bond yield averaged 4.89% in October 2026, with the policy rate standing at 2.50%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Headline consumer prices rose 3.4% year-on-year in October 2026, while core inflation excluding food and energy registered at 1.7%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "IMF WEO forecasts project real GDP growth of 0.4% alongside a fiscal deficit of -5.4% of GDP for 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "Stable French benchmark yields and an unchanged euro rate backdrop provide no new directional pressure on emerging-market borrowing costs.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 0.4%",
+   "Real GDP growth 2027 (IMF WEO forecast): 0.7%",
+   "Inflation 2026 (IMF WEO forecast): 2.4%",
+   "Inflation 2027 (IMF WEO forecast): 2.2%",
+   "Govt debt 2026 (IMF WEO forecast): 118.5% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 120.4% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -5.4% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -5.2% of GDP",
+   "Current account 2026 (IMF WEO forecast): -0.7% of GDP",
+   "Current account 2027 (IMF WEO forecast): -0.2% of GDP",
+   "Policy rate (BIS, 2026-10): 2.50%",
+   "EUR per USD (open.er-api.com, Tue, 01 Dec 2026): 0.9183",
+   "10-year government bond yield (OECD, monthly average, 2026-10): 4.89%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 3.4%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 1.3%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 1.7%"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "inflation",
+   "growth"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "GBR",
+  "country": "United Kingdom",
+  "group": "global",
+  "headline": "UK newsflow quiet as 10-year gilt yields hold at 5.34% and inflation at 3.7%",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No material UK news was reported in the last 36 hours, leaving markets focused on existing macro data.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "The UK policy rate stood at 3.75% as of October 2026, with the 10-year government bond yield averaging 5.34%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "All-items consumer prices increased 3.7% year-on-year in October 2026, while core CPI excluding food and energy rose 3.1%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "IMF forecasts project 2026 real GDP growth at 1.3%, inflation at 3.3%, and government debt reaching 102.0% of GDP.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "Elevated UK gilt yields around 5.34% keep global borrowing costs firm, sustaining refinancing pressure for emerging-market hard-currency issuers.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 1.3%",
+   "Real GDP growth 2027 (IMF WEO forecast): 1.2%",
+   "Inflation 2026 (IMF WEO forecast): 3.3%",
+   "Inflation 2027 (IMF WEO forecast): 2.8%",
+   "Govt debt 2026 (IMF WEO forecast): 102.0% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 102.5% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -3.8% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -3.0% of GDP",
+   "Current account 2026 (IMF WEO forecast): -3.3% of GDP",
+   "Current account 2027 (IMF WEO forecast): -3.2% of GDP",
+   "Policy rate (BIS, 2026-10): 3.75%",
+   "GBP per USD (open.er-api.com, Tue, 01 Dec 2026): 0.7667",
+   "10-year government bond yield (OECD, monthly average, 2026-10): 5.34%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 3.7%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 0.9%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 3.1%"
+  ],
+  "tags": [
+   "inflation",
+   "fiscal-policy",
+   "growth"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "JPN",
+  "country": "Japan",
+  "group": "global",
+  "headline": "No fresh macro headlines for Japan with policy rate steady at 1.25%",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No material news has emerged in the last 36 hours for Japan.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "The Bank of Japan policy rate was recorded at 1.25% as of October 2026, with the 10-year government bond yield averaging 2.75%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Headline consumer prices rose 2.3% year-on-year in October 2026, while the exchange rate stood at 159.6 JPY per USD on December 1.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "With no fresh policy catalysts or news flow, stable Japanese yields near 2.75% and JPY at 159.6 leave global liquidity conditions and EM cross-currency spillovers unchanged today.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 0.7%",
+   "Real GDP growth 2027 (IMF WEO forecast): 0.7%",
+   "Inflation 2026 (IMF WEO forecast): 2.0%",
+   "Inflation 2027 (IMF WEO forecast): 2.6%",
+   "Govt debt 2026 (IMF WEO forecast): 199.4% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 196.4% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -1.4% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -2.1% of GDP",
+   "Current account 2026 (IMF WEO forecast): 4.6% of GDP",
+   "Current account 2027 (IMF WEO forecast): 4.3% of GDP",
+   "Policy rate (BIS, 2026-10): 1.25%",
+   "JPY per USD (open.er-api.com, Tue, 01 Dec 2026): 159.6",
+   "10-year government bond yield (OECD, monthly average, 2026-10): 2.75%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 2.3%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 2.9%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 2.2%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "exchange-rates",
+   "financial-markets"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "CHN",
+  "country": "China",
+  "group": "global",
+  "headline": "No material developments reported for China over the past 36 hours",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No relevant headlines or major policy developments were reported for China in the last 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "Recent macro indicators show 10-year government bond yields averaged 1.68% in September 2026, with the policy rate at 3.00% as of October 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Consumer price inflation was 0.7% year-on-year in October 2026, weighed down by a 2.9% contraction in food prices.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The IMF forecasts real GDP growth slowing from 4.5% in 2026 to 4.0% in 2027, alongside elevated fiscal deficits of 8.0% and 8.4% of GDP.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "The lack of fresh catalysts leaves EM sovereign assets trading on broader global sentiment. Persistent low inflation and modest growth forecasts in China maintain a subdued outlook for commodity-sensitive EM exporters.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 4.5%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.0%",
+   "Inflation 2026 (IMF WEO forecast): 1.0%",
+   "Inflation 2027 (IMF WEO forecast): 1.4%",
+   "Govt debt 2026 (IMF WEO forecast): 104.4% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 109.1% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -8.0% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -8.4% of GDP",
+   "Current account 2026 (IMF WEO forecast): 4.0% of GDP",
+   "Current account 2027 (IMF WEO forecast): 3.9% of GDP",
+   "Policy rate (BIS, 2026-10): 3.00%",
+   "CNY per USD (open.er-api.com, Tue, 01 Dec 2026): 6.668",
+   "10-year government bond yield (OECD, monthly average, 2026-09): 1.68%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 0.7%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): -2.9%"
+  ],
+  "tags": [
+   "growth",
+   "fiscal-policy",
+   "financial-markets"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "POL",
+  "country": "Poland",
+  "group": "ceemea",
+  "headline": "No material news for Poland as macro forecasts highlight elevated fiscal deficits",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No material sovereign or economic headlines were reported for Poland in the last 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "IMF forecasts project fiscal deficits of -7.2% of GDP in 2026 and -7.0% in 2027, with government debt rising from 66.6% to 70.7% of GDP.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The policy rate stood at 3.75% in October 2026, alongside an OECD 10-year government bond yield of 6.32% and headline inflation of 3.5%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "In the absence of fresh catalysts, Poland's bonds remain anchored by wide projected fiscal deficits exceeding 7% of GDP and debt expanding above 70% of GDP by 2027.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 3.4%",
+   "Real GDP growth 2027 (IMF WEO forecast): 2.5%",
+   "Inflation 2026 (IMF WEO forecast): 3.2%",
+   "Inflation 2027 (IMF WEO forecast): 2.8%",
+   "Govt debt 2026 (IMF WEO forecast): 66.6% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 70.7% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -7.2% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -7.0% of GDP",
+   "Current account 2026 (IMF WEO forecast): -1.9% of GDP",
+   "Current account 2027 (IMF WEO forecast): -1.5% of GDP",
+   "Policy rate (BIS, 2026-10): 3.75%",
+   "PLN per USD (open.er-api.com, Tue, 01 Dec 2026): 4.104",
+   "10-year government bond yield (OECD, monthly average, 2026-10): 6.32%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 3.5%",
+   "Consumer prices, food, year-on-year (OECD, 2025-12): 2.4%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2025-12): 2.7%"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "financial-markets",
+   "monetary-policy"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "HUN",
+  "country": "Hungary",
+  "group": "ceemea",
+  "headline": "No new developments; macroeconomic baseline shows elevated fiscal deficits and debt",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No material headlines or data updates were reported for Hungary over the last 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "The IMF forecasts Hungary's fiscal balance at -7.3% of GDP for 2026 and -6.2% for 2027, with government debt rising to 81.4% of GDP by 2027.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "OECD data for October 2026 shows all-items consumer price inflation at 2.0% year-on-year, while core inflation excluding food and energy remains at 3.4%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Hungary's policy rate stood at 5.50% and the 10-year government bond yield averaged 5.57% in October 2026, with the currency trading at 339.3 HUF per USD on December 1, 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "In the absence of fresh catalysts, sovereign bonds remain anchored by wide projected fiscal deficits above 6% of GDP and debt exceeding 78% of GDP. Core inflation at 3.4% also limits scope for aggressive policy easing.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 1.9%",
+   "Real GDP growth 2027 (IMF WEO forecast): 2.1%",
+   "Inflation 2026 (IMF WEO forecast): 1.9%",
+   "Inflation 2027 (IMF WEO forecast): 2.8%",
+   "Govt debt 2026 (IMF WEO forecast): 78.7% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 81.4% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -7.3% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -6.2% of GDP",
+   "Current account 2026 (IMF WEO forecast): -0.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): 0.3% of GDP",
+   "Policy rate (BIS, 2026-10): 5.50%",
+   "HUF per USD (open.er-api.com, Tue, 01 Dec 2026): 339.3",
+   "10-year government bond yield (OECD, monthly average, 2026-10): 5.57%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 2.0%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): -4.2%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 3.4%"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "financial-markets",
+   "monetary-policy"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "ROU",
+  "country": "Romania",
+  "group": "ceemea",
+  "headline": "Quiet day",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "No bond-relevant headlines and no data changes since the last brief.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): -0.5%",
+   "Real GDP growth 2027 (IMF WEO forecast): 2.2%",
+   "Inflation 2026 (IMF WEO forecast): 8.2%",
+   "Inflation 2027 (IMF WEO forecast): 4.1%",
+   "Govt debt 2026 (IMF WEO forecast): 62.6% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 64.9% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -6.2% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -5.8% of GDP",
+   "Current account 2026 (IMF WEO forecast): -7.0% of GDP",
+   "Current account 2027 (IMF WEO forecast): -6.7% of GDP",
+   "Policy rate (BIS, 2026-10): 6.50%",
+   "RON per USD (open.er-api.com, Tue, 01 Dec 2026): 4.902"
+  ],
+  "tags": [
+   "financial-markets"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "TUR",
+  "country": "T\u00fcrkiye",
+  "group": "ceemea",
+  "headline": "No fresh headlines for T\u00fcrkiye; policy rate stands at 36.00% amid high inflation",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No material headlines were reported for T\u00fcrkiye over the past 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "October 2026 inflation registered at 29.8% year-on-year, with the central bank policy rate standing at 36.00%.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "IMF WEO forecasts project 2026 real GDP growth at 2.7% alongside an inflation rate of 31.2% and a fiscal deficit of -3.1% of GDP.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The Turkish lira traded at 50.84 per USD as of December 1, 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "With no new headlines, T\u00fcrkiye's sovereign debt profile remains anchored by elevated inflation and tight monetary policy, while debt to GDP remains moderate at 22.5%.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 2.7%",
+   "Real GDP growth 2027 (IMF WEO forecast): 3.6%",
+   "Inflation 2026 (IMF WEO forecast): 31.2%",
+   "Inflation 2027 (IMF WEO forecast): 26.5%",
+   "Govt debt 2026 (IMF WEO forecast): 22.5% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 22.6% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -3.1% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -3.9% of GDP",
+   "Current account 2026 (IMF WEO forecast): -2.9% of GDP",
+   "Current account 2027 (IMF WEO forecast): -2.4% of GDP",
+   "Policy rate (BIS, 2026-10): 36.00%",
+   "TRY per USD (open.er-api.com, Tue, 01 Dec 2026): 50.84",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 29.8%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 27.7%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 28.2%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "fiscal-policy",
+   "growth"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "KAZ",
+  "country": "Kazakhstan",
+  "group": "ceemea",
+  "headline": "No material sovereign developments for Kazakhstan; baseline macroeconomic forecasts remain unchanged",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No material headlines or sovereign developments were reported for Kazakhstan over the last 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "IMF WEO forecasts project real GDP growth at 4.4% in 2026 and 4.9% in 2027, with inflation expected at 10.3% and 8.2% respectively.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Government debt is projected at 23.8% of GDP in 2026 and 25.1% in 2027, while the fiscal deficit is forecast to widen from -1.0% to -2.3% of GDP.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The current account balance is projected to shift from 0.5% of GDP in 2026 to -0.7% in 2027, with KZT trading at 456.3 per USD.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "The lack of fresh catalysts and stable baseline metrics should keep Kazakhstan's hard-currency sovereign debt trading in line with broader emerging market sentiment. Low debt-to-GDP levels remain fundamentally supportive.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 4.4%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.9%",
+   "Inflation 2026 (IMF WEO forecast): 10.3%",
+   "Inflation 2027 (IMF WEO forecast): 8.2%",
+   "Govt debt 2026 (IMF WEO forecast): 23.8% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 25.1% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -1.0% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -2.3% of GDP",
+   "Current account 2026 (IMF WEO forecast): 0.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): -0.7% of GDP",
+   "Policy rate: not published by BIS for this country",
+   "KZT per USD (open.er-api.com, Tue, 01 Dec 2026): 456.3"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "growth",
+   "inflation"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "EGY",
+  "country": "Egypt",
+  "group": "ceemea",
+  "headline": "No material headlines reported for Egypt over the past 36 hours",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No relevant headlines or major policy developments were reported for Egypt over the last 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "IMF WEO forecasts project a fiscal deficit of -11.4% of GDP and government debt at 84.0% of GDP for 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The Egyptian pound is quoted at 54.41 per USD as of December 1, 2026.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "Trading in Egyptian sovereign bonds will be driven by broader emerging-market sentiment and existing baseline fundamentals given the absence of fresh domestic catalysts.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 5.1%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.7%",
+   "Inflation 2026 (IMF WEO forecast): 13.3%",
+   "Inflation 2027 (IMF WEO forecast): 14.8%",
+   "Govt debt 2026 (IMF WEO forecast): 84.0% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 82.9% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -11.4% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -8.9% of GDP",
+   "Current account 2026 (IMF WEO forecast): -4.4% of GDP",
+   "Current account 2027 (IMF WEO forecast): -4.9% of GDP",
+   "Policy rate: not published by BIS for this country",
+   "EGP per USD (open.er-api.com, Tue, 01 Dec 2026): 54.41"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "exchange-rates",
+   "growth"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "SAU",
+  "country": "Saudi Arabia",
+  "group": "ceemea",
+  "headline": "No material developments reported; baseline macroeconomic projections remain steady",
+  "method": "llm:gemini-3.8-flash",
+  "bullets": [
+   {
+    "text": "No relevant headlines or fresh developments were reported for Saudi Arabia over the last 36 hours.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": [
+     "Figure 36 not found in any source; check before use."
+    ]
+   },
+   {
+    "text": "The IMF forecasts real GDP growth of -3.3% in 2026 before rebounding to 7.9% in 2027, with inflation projected at 1.9% and 2.2% respectively.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Fiscal balances are projected at -6.5% of GDP in 2026 and -4.0% in 2027, while government debt is seen at 35.4% and 37.3% of GDP.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The policy rate stood at 4.50% as of September 2026, with consumer price inflation at 1.7% year-on-year in October 2026 and the riyal pegged at 3.75 per USD.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "With no new sovereign headlines, Saudi dollar bonds will likely track broader global rate moves against stable headline debt levels and a consistent currency peg.",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): -3.3%",
+   "Real GDP growth 2027 (IMF WEO forecast): 7.9%",
+   "Inflation 2026 (IMF WEO forecast): 1.9%",
+   "Inflation 2027 (IMF WEO forecast): 2.2%",
+   "Govt debt 2026 (IMF WEO forecast): 35.4% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 37.3% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -6.5% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -4.0% of GDP",
+   "Current account 2026 (IMF WEO forecast): -3.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): -1.3% of GDP",
+   "Policy rate (BIS, 2026-09): 4.50%",
+   "SAR per USD (open.er-api.com, Tue, 01 Dec 2026): 3.75",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 1.7%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 1.1%"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "growth",
+   "monetary-policy"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "NGA",
+  "country": "Nigeria",
+  "group": "ceemea",
+  "headline": "Quiet day",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "No bond-relevant headlines and no data changes since the last brief.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 4.2%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.3%",
+   "Inflation 2026 (IMF WEO forecast): 15.6%",
+   "Inflation 2027 (IMF WEO forecast): 14.7%",
+   "Govt debt 2026 (IMF WEO forecast): 34.6% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 32.8% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -3.3% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -2.9% of GDP",
+   "Current account 2026 (IMF WEO forecast): 7.0% of GDP",
+   "Current account 2027 (IMF WEO forecast): 4.4% of GDP",
+   "Policy rate: not published by BIS for this country",
+   "NGN per USD (open.er-api.com, Tue, 01 Dec 2026): 1371"
+  ],
+  "tags": [
+   "financial-markets"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "KEN",
+  "country": "Kenya",
+  "group": "ceemea",
+  "headline": "Quiet day",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "No bond-relevant headlines and no data changes since the last brief.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 4.5%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.7%",
+   "Inflation 2026 (IMF WEO forecast): 6.0%",
+   "Inflation 2027 (IMF WEO forecast): 5.0%",
+   "Govt debt 2026 (IMF WEO forecast): 72.9% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 73.8% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -6.6% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -6.1% of GDP",
+   "Current account 2026 (IMF WEO forecast): -4.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): -4.1% of GDP",
+   "Policy rate: not published by BIS for this country",
+   "KES per USD (open.er-api.com, Tue, 01 Dec 2026): 130.2"
+  ],
+  "tags": [
+   "financial-markets"
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "iso3": "ZAF",
+  "country": "South Africa",
+  "group": "ceemea",
+  "headline": "Quiet day",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "No bond-relevant headlines and no data changes since the last brief.",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 1.0%",
+   "Real GDP growth 2027 (IMF WEO forecast): 1.3%",
+   "Inflation 2026 (IMF WEO forecast): 4.4%",
+   "Inflation 2027 (IMF WEO forecast): 3.9%",
+   "Govt debt 2026 (IMF WEO forecast): 78.0% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 78.1% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -4.4% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -3.9% of GDP",
+   "Current account 2026 (IMF WEO forecast): -0.7% of GDP",
+   "Current account 2027 (IMF WEO forecast): -0.9% of GDP",
+   "Policy rate (BIS, 2026-10): 7.25%",
+   "ZAR per USD (open.er-api.com, Tue, 01 Dec 2026): 17.39",
+   "10-year government bond yield (OECD, monthly average, 2026-10): 8.94%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 5.0%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 1.1%"
+  ],
+  "tags": [
+   "financial-markets"
+  ]
+ }
+]

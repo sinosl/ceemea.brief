@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEEMEA Morning Brief · 2026-12-01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef; --paper:#fffdf9; --ink:#1b1f24; --muted:#5d6670; --line:#e2ddd3;
+  --accent:#0f4c5c; --accent-soft:#e3eef0; --warn:#9a5b00; --warn-soft:#fbf0dc; --up:#1d6b3a; --down:#a12a2a;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121417; --paper:#1a1d21; --ink:#e7e4de; --muted:#9aa3ac; --line:#2c3137;
+  --accent:#7fc4d4; --accent-soft:#1f3238; --warn:#e9b45a; --warn-soft:#33291a; --up:#6cc28d; --down:#e88a8a;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line);background:var(--paper)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:22px;padding-bottom:18px;flex-wrap:wrap}
+.kicker{font:500 11.5px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+h1{font:600 34px/1.1 Newsreader,Georgia,serif;margin:8px 0 0;letter-spacing:-.01em}
+.date{color:var(--muted);font-size:14px}
+nav{display:flex;gap:16px}nav a{font-size:13.5px;text-decoration:none}
+.banner{background:var(--warn-soft);color:var(--warn);font-weight:600;text-align:center;padding:8px;font-size:13px;letter-spacing:.04em}
+.status{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
+.pill{font:500 12px/1 "IBM Plex Mono",monospace;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--muted)}
+.pill b{color:var(--ink);font-weight:500}
+.pill.warn{border-color:var(--warn);color:var(--warn)}
+h2{font:600 22px/1.2 Newsreader,Georgia,serif;margin:34px 0 12px}
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font:500 11px/1.3 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:var(--paper);vertical-align:bottom}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:0}
+td .reg{display:block;font-size:11.5px;color:var(--muted)}
+.neg{color:var(--down)} .alert{color:var(--warn);font-weight:600}
+.changes{list-style:none;padding:0;margin:0;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.changes li{padding:10px 14px;border-bottom:1px solid var(--line)}
+.changes li:last-child{border-bottom:0}
+.changes .c{font-weight:600;margin-right:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(480px,1fr));gap:16px}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:flex;flex-direction:column}
+.card header{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.card h3{font:600 20px/1.2 Newsreader,Georgia,serif;margin:0}
+.meta{font:500 11px/1 "IBM Plex Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.lede{font-weight:600;margin:10px 0 6px}
+.card ul.b{margin:6px 0 0;padding-left:18px}
+.card ul.b li{margin:6px 0}
+.cite{font:500 10.5px/1 "IBM Plex Mono",monospace;background:var(--accent-soft);color:var(--accent);padding:2px 5px;border-radius:4px;text-decoration:none;margin-left:3px;white-space:nowrap}
+.flag{display:block;margin-top:3px;font-size:12.5px;color:var(--warn);background:var(--warn-soft);padding:3px 8px;border-radius:4px}
+.angle{margin-top:12px;padding:10px 12px;border-left:3px solid var(--accent);background:var(--accent-soft);font-size:14px}
+.angle b{font:500 11px/1 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:4px;color:var(--accent)}
+.note{font-size:12.5px;color:var(--warn);margin-top:8px}
+.dd{display:inline-block;margin-top:12px;font-size:13px;font-weight:500;text-decoration:none}
+details{margin-top:12px;font-size:13px}
+summary{cursor:pointer;color:var(--muted)}
+details ol{padding-left:0;list-style:none;margin:8px 0 0}
+details li{margin:5px 0}
+details .sid{font:500 11px "IBM Plex Mono",monospace;color:var(--accent);margin-right:6px}
+details .pub{color:var(--muted)}
+footer{margin:40px 0 50px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer h4{font:600 15px Newsreader,Georgia,serif;color:var(--ink);margin:0 0 6px}
+@media print{nav,.status,details{display:none}.card{break-inside:avoid}body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div>
+    <div class="kicker">Emerging markets debt · CEEMEA, with global drivers</div>
+    <h1>Morning Brief</h1>
+    <div class="date">Tuesday 1 December 2026</div>
+  </div>
+  <nav><a href="../index.html">Latest</a><a href="../country/index.html">Countries</a><a href="../weekly/index.html">This week</a><a href="../topics/index.html">Topics</a><a href="../archive/index.html">Archive</a><a href="#method">Method</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="status">
+    <span class="pill">Summaries <b>LLM · gemini-3.8-flash</b></span>
+    <span class="pill">News <b>0/16 feeds</b></span>
+    <span class="pill">IMF <b>ok</b></span>
+    <span class="pill">BIS <b>ok (11 rates)</b></span>
+    <span class="pill">FX <b>ok</b></span>
+<span class="pill">Yields <b>9 countries</b></span><span class="pill">CPI <b>11 countries</b></span>    <span class="pill warn">Flags <b>13</b> / 49 bullets</span>
+<span class="pill">Compared with <b>2026-11-25</b></span>  </div>
+
+  <h2>Global drivers</h2>
+  <div class="table-scroll"><table>
+    <thead><tr>
+      <th>Economy</th><th>Policy rate<br>BIS, %</th><th>10-year yield<br>%</th><th>Inflation<br>latest, % y/y</th><th>Core inflation<br>latest, % y/y</th>
+      <th>Real GDP growth<br>2026, %</th><th>FX<br>per USD</th><th>Flags</th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="#USA">United States</a><span class="reg">North America · <a href="../country/USA.html">deep dive</a></span></td>
+        <td>3.88</td>
+        <td class="alert" title="10-year government bond yield rose 22bp to 5.13% since the last brief (OECD, monthly average).">5.13<span class="reg">2026-10 · monthly average</span></td>
+        <td>3.7<span class="reg">2026-09</span></td>
+        <td>2.5<span class="reg">2026-08</span></td>
+<td class="">2.3</td>
+        <td class="" title=""><span class="reg">base</span></td>
+        <td class="alert">1</td>
+      </tr>
+      <tr>
+        <td><a href="#DEU">Germany</a><span class="reg">Euro area · <a href="../country/DEU.html">deep dive</a></span></td>
+        <td>2.50</td>
+        <td class="alert" title="10-year government bond yield fell 12bp to 3.30% since the last brief (OECD, monthly average).">3.30<span class="reg">2026-11 · monthly average</span></td>
+        <td>2.9<span class="reg">2026-10</span></td>
+        <td>2.3<span class="reg">2026-10</span></td>
+<td class="">1.3</td>
+        <td class="" title="">0.918 <span class="reg" style="display:inline">EUR</span></td>
+        <td class="alert">1</td>
+      </tr>
+      <tr>
+        <td><a href="#FRA">France</a><span class="reg">Euro area · <a href="../country/FRA.html">deep dive</a></span></td>
+        <td>2.50</td>
+        <td class="" title="">4.89<span class="reg">2026-10 · monthly average</span></td>
+        <td>3.4<span class="reg">2026-10</span></td>
+        <td>1.7<span class="reg">2026-10</span></td>
+<td class="">0.4</td>
+        <td class="" title="">0.918 <span class="reg" style="display:inline">EUR</span></td>
+        <td class="alert">1</td>
+      </tr>
+      <tr>
+        <td><a href="#GBR">United Kingdom</a><span class="reg">Europe · <a href="../country/GBR.html">deep dive</a></span></td>
+        <td>3.75</td>
+        <td class="" title="">5.34<span class="reg">2026-10 · monthly average</span></td>
+        <td>3.7<span class="reg">2026-10</span></td>
+        <td>3.1<span class="reg">2026-10</span></td>
+<td class="">1.3</td>
+        <td class="" title="">0.767 <span class="reg" style="display:inline">GBP</span></td>
+        <td class="alert">1</td>
+      </tr>
+      <tr>
+        <td><a href="#JPN">Japan</a><span class="reg">Asia · <a href="../country/JPN.html">deep dive</a></span></td>
+        <td>1.25</td>
+        <td class="" title="">2.75<span class="reg">2026-10 · monthly average</span></td>
+        <td>2.3<span class="reg">2026-10</span></td>
+        <td>2.2<span class="reg">2026-10</span></td>
+<td class="">0.7</td>
+        <td class="" title="">159.6 <span class="reg" style="display:inline">JPY</span></td>
+        <td class="alert">1</td>
+      </tr>
+      <tr>
+        <td><a href="#CHN">China</a><span class="reg">Asia · <a href="../country/CHN.html">deep dive</a></span></td>
+        <td>3.00</td>
+        <td class="" title="">1.68<span class="reg">2026-09 · monthly average</span></td>
+        <td>0.7<span class="reg">2026-10</span></td>
+        <td><span class="reg">n/a</span></td>
+<td class="">4.5</td>
+        <td class="" title="">6.668 <span class="reg" style="display:inline">CNY</span></td>
+        <td class="alert">1</td>
+      </tr>
+    </tbody>
+  </table></div>
+  <p class="date" style="font-size:12.5px">The policy and markets of these economies set global financing conditions for emerging markets. US 10-year yield is the daily US Treasury close; other yields are OECD monthly averages. Inflation is the latest OECD monthly figure where published, otherwise the IMF forecast. Germany and France share the ECB policy rate.</p>
+
+  <h2>CEEMEA dashboard</h2>
+  <div class="table-scroll"><table>
+    <thead><tr>
+      <th>Country</th>
+<th>Real GDP growth<br>2026, %</th><th>Inflation<br>2026, %</th><th>Govt debt<br>2026, % GDP</th><th>Fiscal balance<br>2026, % GDP</th><th>Current account<br>2026, % GDP</th>      <th>Policy rate<br>BIS, %</th><th>FX<br>per USD</th><th>Flags</th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="#POL">Poland</a><span class="reg">CEE · <a href="../country/POL.html">deep dive</a></span></td>
+<td class="">3.4</td><td class="">3.2</td><td class="">66.6</td><td class="neg">-7.2</td><td class="neg">-1.9</td>        <td>3.75</td>
+        <td class="" title="">4.104 <span class="reg" style="display:inline">PLN</span></td>
+        <td class="alert">2</td>
+      </tr>
+      <tr>
+        <td><a href="#HUN">Hungary</a><span class="reg">CEE · <a href="../country/HUN.html">deep dive</a></span></td>
+<td class="">1.9</td><td class="">1.9</td><td class="">78.7</td><td class="neg">-7.3</td><td class="neg">-0.5</td>        <td>5.50</td>
+        <td class="" title="">339.3 <span class="reg" style="display:inline">HUF</span></td>
+        <td class="alert">2</td>
+      </tr>
+      <tr>
+        <td><a href="#ROU">Romania</a><span class="reg">CEE · <a href="../country/ROU.html">deep dive</a></span></td>
+<td class="neg">-0.5</td><td class="">8.2</td><td class="">62.6</td><td class="neg">-6.2</td><td class="neg">-7.0</td>        <td>6.50</td>
+        <td class="" title="">4.902 <span class="reg" style="display:inline">RON</span></td>
+        <td class=""></td>
+      </tr>
+      <tr>
+        <td><a href="#TUR">Türkiye</a><span class="reg">CEE · <a href="../country/TUR.html">deep dive</a></span></td>
+<td class="">2.7</td><td class="">31.2</td><td class="">22.5</td><td class="neg">-3.1</td><td class="neg">-2.9</td>        <td>36.00</td>
+        <td class="" title="">50.8 <span class="reg" style="display:inline">TRY</span></td>
+        <td class=""></td>
+      </tr>
+      <tr>
+        <td><a href="#KAZ">Kazakhstan</a><span class="reg">Central Asia · <a href="../country/KAZ.html">deep dive</a></span></td>
+<td class="">4.4</td><td class="">10.3</td><td class="">23.8</td><td class="neg">-1.0</td><td class="">0.5</td>        <td><span class="reg">n/a</span></td>
+        <td class="" title="">456.3 <span class="reg" style="display:inline">KZT</span></td>
+        <td class="alert">1</td>
+      </tr>
+      <tr>
+        <td><a href="#EGY">Egypt</a><span class="reg">Middle East · <a href="../country/EGY.html">deep dive</a></span></td>
+<td class="">5.1</td><td class="">13.3</td><td class="">84.0</td><td class="neg">-11.4</td><td class="neg">-4.4</td>        <td><span class="reg">n/a</span></td>
+        <td class="" title="">54.4 <span class="reg" style="display:inline">EGP</span></td>
+        <td class="alert">1</td>
+      </tr>
+      <tr>
+        <td><a href="#SAU">Saudi Arabia</a><span class="reg">Middle East · <a href="../country/SAU.html">deep dive</a></span></td>
+<td class="neg">-3.3</td><td class="">1.9</td><td class="">35.4</td><td class="neg">-6.5</td><td class="neg">-3.5</td>        <td>4.50</td>
+        <td class="" title="">3.750 <span class="reg" style="display:inline">SAR</span></td>
+        <td class="alert">1</td>
+      </tr>
+      <tr>
+        <td><a href="#NGA">Nigeria</a><span class="reg">Africa · <a href="../country/NGA.html">deep dive</a></span></td>
+<td class="">4.2</td><td class="">15.6</td><td class="">34.6</td><td class="neg">-3.3</td><td class="">7.0</td>        <td><span class="reg">n/a</span></td>
+        <td class="" title="">1370.9 <span class="reg" style="display:inline">NGN</span></td>
+        <td class=""></td>
+      </tr>
+      <tr>
+        <td><a href="#KEN">Kenya</a><span class="reg">Africa · <a href="../country/KEN.html">deep dive</a></span></td>
+<td class="">4.5</td><td class="">6.0</td><td class="">72.9</td><td class="neg">-6.6</td><td class="neg">-4.5</td>        <td><span class="reg">n/a</span></td>
+        <td class="" title="">130.2 <span class="reg" style="display:inline">KES</span></td>
+        <td class=""></td>
+      </tr>
+      <tr>
+        <td><a href="#ZAF">South Africa</a><span class="reg">Africa · <a href="../country/ZAF.html">deep dive</a></span></td>
+<td class="">1.0</td><td class="">4.4</td><td class="">78.0</td><td class="neg">-4.4</td><td class="neg">-0.7</td>        <td>7.25</td>
+        <td class="" title="">17.4 <span class="reg" style="display:inline">ZAR</span></td>
+        <td class=""></td>
+      </tr>
+    </tbody>
+  </table></div>
+  <p class="date" style="font-size:12.5px">IMF figures are World Economic Outlook forecasts for 2026. Policy rates are BIS monthly series (Kazakhstan, Egypt, Nigeria, Kenya not covered by BIS). FX from open.er-api.com.</p>
+
+  <h2>What changed since the last brief</h2>
+  <ul class="changes">
+<li><span class="c">United States</span>10-year government bond yield rose 22bp to 5.13% since the last brief (OECD, monthly average).</li><li><span class="c">Germany</span>10-year government bond yield fell 12bp to 3.30% since the last brief (OECD, monthly average).</li>  </ul>
+
+
+  <h2>Global drivers: today's news</h2>
+  <div class="grid">
+    <article class="card" id="USA">
+      <header><h3>United States</h3><span class="meta">North America · 0 sources</span></header>
+      <p class="lede">US 10-year yields rise 22bp to 5.13% amid steady macroeconomic backdrop</p>
+      <ul class="b">
+        <li>No relevant news headlines were reported for the United States over the last 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>The 10-year government bond yield rose 22bp since the last brief to reach a monthly average of 5.13% in October 2026.
+<span class="cite">DATA</span>        </li>
+        <li>Annual all-items consumer price inflation stood at 3.7% in September 2026, alongside a BIS policy rate of 3.88% in October 2026.
+<span class="cite">DATA</span>        </li>
+        <li>IMF WEO forecasts project real GDP growth of 2.3% and a fiscal deficit of -8.5% of GDP for 2026.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Why it matters for EM</b>Higher US Treasury yields typically tighten external financing conditions for emerging-market sovereigns, raising borrowing costs on hard-currency debt and pressuring EM currencies.
+</div>
+      <a class="dd" href="../country/USA.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 2.3%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 2.3%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 3.6%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 2.8%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 126.8% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 128.7% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -8.5% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -7.8% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -3.9% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -3.8% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 3.88%</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-10): 5.13%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-09): 3.7%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-08): 2.2%</li><li><span class="sid">DATA</span>Consumer prices, excluding food and energy, year-on-year (OECD, 2026-08): 2.5%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="DEU">
+      <header><h3>Germany</h3><span class="meta">Euro area · 0 sources</span></header>
+      <p class="lede">German 10-year yield falls to 3.30% with no new headlines reported</p>
+      <ul class="b">
+        <li>There were no relevant news headlines reported for Germany in the last 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>Germany's 10-year government bond yield fell 12bp to a monthly average of 3.30% for November 2026.
+<span class="cite">DATA</span>        </li>
+        <li>Headline consumer price inflation stood at 2.9% year-on-year in October 2026, while core inflation excluding food and energy was 2.3%.
+<span class="cite">DATA</span>        </li>
+        <li>The policy rate stood at 2.50% in October 2026, with the euro trading at 0.9183 per USD on December 1.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Why it matters for EM</b>Lower German Bund yields marginally ease global financing benchmarks for emerging-market hard-currency issuers, though the lack of fresh macro catalysts leaves sentiment largely unchanged.
+</div>
+      <a class="dd" href="../country/DEU.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 1.3%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 1.1%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 2.7%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 3.1%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 64.6% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 66.9% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -4.3% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -4.6% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): 4.5% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): 4.2% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 2.50%</li><li><span class="sid">DATA</span>EUR per USD (open.er-api.com, Tue, 01 Dec 2026): 0.9183</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-11): 3.30%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 2.9%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): 0.2%</li><li><span class="sid">DATA</span>Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 2.3%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="FRA">
+      <header><h3>France</h3><span class="meta">Euro area · 0 sources</span></header>
+      <p class="lede">No material headlines for France as 10-year yields hold at 4.89%</p>
+      <ul class="b">
+        <li>There were no relevant headlines reported for France over the past 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>The 10-year government bond yield averaged 4.89% in October 2026, with the policy rate standing at 2.50%.
+<span class="cite">DATA</span>        </li>
+        <li>Headline consumer prices rose 3.4% year-on-year in October 2026, while core inflation excluding food and energy registered at 1.7%.
+<span class="cite">DATA</span>        </li>
+        <li>IMF WEO forecasts project real GDP growth of 0.4% alongside a fiscal deficit of -5.4% of GDP for 2026.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Why it matters for EM</b>Stable French benchmark yields and an unchanged euro rate backdrop provide no new directional pressure on emerging-market borrowing costs.
+</div>
+      <a class="dd" href="../country/FRA.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 0.4%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 0.7%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 2.4%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 2.2%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 118.5% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 120.4% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -5.4% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -5.2% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -0.7% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -0.2% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 2.50%</li><li><span class="sid">DATA</span>EUR per USD (open.er-api.com, Tue, 01 Dec 2026): 0.9183</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-10): 4.89%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 3.4%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): 1.3%</li><li><span class="sid">DATA</span>Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 1.7%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="GBR">
+      <header><h3>United Kingdom</h3><span class="meta">Europe · 0 sources</span></header>
+      <p class="lede">UK newsflow quiet as 10-year gilt yields hold at 5.34% and inflation at 3.7%</p>
+      <ul class="b">
+        <li>No material UK news was reported in the last 36 hours, leaving markets focused on existing macro data.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>The UK policy rate stood at 3.75% as of October 2026, with the 10-year government bond yield averaging 5.34%.
+<span class="cite">DATA</span>        </li>
+        <li>All-items consumer prices increased 3.7% year-on-year in October 2026, while core CPI excluding food and energy rose 3.1%.
+<span class="cite">DATA</span>        </li>
+        <li>IMF forecasts project 2026 real GDP growth at 1.3%, inflation at 3.3%, and government debt reaching 102.0% of GDP.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Why it matters for EM</b>Elevated UK gilt yields around 5.34% keep global borrowing costs firm, sustaining refinancing pressure for emerging-market hard-currency issuers.
+</div>
+      <a class="dd" href="../country/GBR.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 1.3%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 1.2%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 3.3%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 2.8%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 102.0% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 102.5% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -3.8% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -3.0% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -3.3% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -3.2% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 3.75%</li><li><span class="sid">DATA</span>GBP per USD (open.er-api.com, Tue, 01 Dec 2026): 0.7667</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-10): 5.34%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 3.7%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): 0.9%</li><li><span class="sid">DATA</span>Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 3.1%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="JPN">
+      <header><h3>Japan</h3><span class="meta">Asia · 0 sources</span></header>
+      <p class="lede">No fresh macro headlines for Japan with policy rate steady at 1.25%</p>
+      <ul class="b">
+        <li>No material news has emerged in the last 36 hours for Japan.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>The Bank of Japan policy rate was recorded at 1.25% as of October 2026, with the 10-year government bond yield averaging 2.75%.
+<span class="cite">DATA</span>        </li>
+        <li>Headline consumer prices rose 2.3% year-on-year in October 2026, while the exchange rate stood at 159.6 JPY per USD on December 1.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Why it matters for EM</b>With no fresh policy catalysts or news flow, stable Japanese yields near 2.75% and JPY at 159.6 leave global liquidity conditions and EM cross-currency spillovers unchanged today.
+</div>
+      <a class="dd" href="../country/JPN.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 0.7%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 0.7%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 2.0%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 2.6%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 199.4% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 196.4% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -1.4% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -2.1% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): 4.6% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): 4.3% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 1.25%</li><li><span class="sid">DATA</span>JPY per USD (open.er-api.com, Tue, 01 Dec 2026): 159.6</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-10): 2.75%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 2.3%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): 2.9%</li><li><span class="sid">DATA</span>Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 2.2%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="CHN">
+      <header><h3>China</h3><span class="meta">Asia · 0 sources</span></header>
+      <p class="lede">No material developments reported for China over the past 36 hours</p>
+      <ul class="b">
+        <li>No relevant headlines or major policy developments were reported for China in the last 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>Recent macro indicators show 10-year government bond yields averaged 1.68% in September 2026, with the policy rate at 3.00% as of October 2026.
+<span class="cite">DATA</span>        </li>
+        <li>Consumer price inflation was 0.7% year-on-year in October 2026, weighed down by a 2.9% contraction in food prices.
+<span class="cite">DATA</span>        </li>
+        <li>The IMF forecasts real GDP growth slowing from 4.5% in 2026 to 4.0% in 2027, alongside elevated fiscal deficits of 8.0% and 8.4% of GDP.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Why it matters for EM</b>The lack of fresh catalysts leaves EM sovereign assets trading on broader global sentiment. Persistent low inflation and modest growth forecasts in China maintain a subdued outlook for commodity-sensitive EM exporters.
+</div>
+      <a class="dd" href="../country/CHN.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 4.5%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 4.0%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 1.0%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 1.4%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 104.4% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 109.1% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -8.0% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -8.4% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): 4.0% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): 3.9% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 3.00%</li><li><span class="sid">DATA</span>CNY per USD (open.er-api.com, Tue, 01 Dec 2026): 6.668</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-09): 1.68%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 0.7%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): -2.9%</li>        </ol>
+      </details>
+    </article>
+  </div>
+
+  <h2>CEEMEA: today's news</h2>
+  <div class="grid">
+    <article class="card" id="POL">
+      <header><h3>Poland</h3><span class="meta">CEE · 0 sources</span></header>
+      <p class="lede">No material news for Poland as macro forecasts highlight elevated fiscal deficits</p>
+      <ul class="b">
+        <li>No material sovereign or economic headlines were reported for Poland in the last 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>IMF forecasts project fiscal deficits of -7.2% of GDP in 2026 and -7.0% in 2027, with government debt rising from 66.6% to 70.7% of GDP.
+<span class="cite">DATA</span>        </li>
+        <li>The policy rate stood at 3.75% in October 2026, alongside an OECD 10-year government bond yield of 6.32% and headline inflation of 3.5%.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Bond angle</b>In the absence of fresh catalysts, Poland's bonds remain anchored by wide projected fiscal deficits exceeding 7% of GDP and debt expanding above 70% of GDP by 2027.
+<span class="flag">⚑ Figure 70 not found in any source; check before use.</span></div>
+      <a class="dd" href="../country/POL.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 3.4%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 2.5%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 3.2%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 2.8%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 66.6% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 70.7% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -7.2% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -7.0% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -1.9% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -1.5% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 3.75%</li><li><span class="sid">DATA</span>PLN per USD (open.er-api.com, Tue, 01 Dec 2026): 4.104</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-10): 6.32%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 3.5%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2025-12): 2.4%</li><li><span class="sid">DATA</span>Consumer prices, excluding food and energy, year-on-year (OECD, 2025-12): 2.7%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="HUN">
+      <header><h3>Hungary</h3><span class="meta">CEE · 0 sources</span></header>
+      <p class="lede">No new developments; macroeconomic baseline shows elevated fiscal deficits and debt</p>
+      <ul class="b">
+        <li>No material headlines or data updates were reported for Hungary over the last 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>The IMF forecasts Hungary's fiscal balance at -7.3% of GDP for 2026 and -6.2% for 2027, with government debt rising to 81.4% of GDP by 2027.
+<span class="cite">DATA</span>        </li>
+        <li>OECD data for October 2026 shows all-items consumer price inflation at 2.0% year-on-year, while core inflation excluding food and energy remains at 3.4%.
+<span class="cite">DATA</span>        </li>
+        <li>Hungary's policy rate stood at 5.50% and the 10-year government bond yield averaged 5.57% in October 2026, with the currency trading at 339.3 HUF per USD on December 1, 2026.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Bond angle</b>In the absence of fresh catalysts, sovereign bonds remain anchored by wide projected fiscal deficits above 6% of GDP and debt exceeding 78% of GDP. Core inflation at 3.4% also limits scope for aggressive policy easing.
+<span class="flag">⚑ Figure 78 not found in any source; check before use.</span></div>
+      <a class="dd" href="../country/HUN.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 1.9%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 2.1%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 1.9%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 2.8%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 78.7% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 81.4% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -7.3% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -6.2% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -0.5% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): 0.3% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 5.50%</li><li><span class="sid">DATA</span>HUF per USD (open.er-api.com, Tue, 01 Dec 2026): 339.3</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-10): 5.57%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 2.0%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): -4.2%</li><li><span class="sid">DATA</span>Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 3.4%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="ROU">
+      <header><h3>Romania</h3><span class="meta">CEE · 0 sources</span></header>
+      <p class="lede">Quiet day</p>
+      <ul class="b">
+        <li>No bond-relevant headlines and no data changes since the last brief.
+<span class="cite">DATA</span>        </li>
+      </ul>
+<div class="note">LLM step failed (BusyError: HTTP 503 after retries: [{
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high deman); fell back to extractive.</div>      <a class="dd" href="../country/ROU.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): -0.5%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 2.2%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 8.2%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 4.1%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 62.6% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 64.9% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -6.2% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -5.8% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -7.0% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -6.7% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 6.50%</li><li><span class="sid">DATA</span>RON per USD (open.er-api.com, Tue, 01 Dec 2026): 4.902</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="TUR">
+      <header><h3>Türkiye</h3><span class="meta">CEE · 0 sources</span></header>
+      <p class="lede">No fresh headlines for Türkiye; policy rate stands at 36.00% amid high inflation</p>
+      <ul class="b">
+        <li>No material headlines were reported for Türkiye over the past 36 hours.
+<span class="cite">DATA</span>        </li>
+        <li>October 2026 inflation registered at 29.8% year-on-year, with the central bank policy rate standing at 36.00%.
+<span class="cite">DATA</span>        </li>
+        <li>IMF WEO forecasts project 2026 real GDP growth at 2.7% alongside an inflation rate of 31.2% and a fiscal deficit of -3.1% of GDP.
+<span class="cite">DATA</span>        </li>
+        <li>The Turkish lira traded at 50.84 per USD as of December 1, 2026.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Bond angle</b>With no new headlines, Türkiye's sovereign debt profile remains anchored by elevated inflation and tight monetary policy, while debt to GDP remains moderate at 22.5%.
+</div>
+      <a class="dd" href="../country/TUR.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 2.7%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 3.6%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 31.2%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 26.5%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 22.5% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 22.6% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -3.1% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -3.9% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -2.9% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -2.4% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 36.00%</li><li><span class="sid">DATA</span>TRY per USD (open.er-api.com, Tue, 01 Dec 2026): 50.84</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 29.8%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): 27.7%</li><li><span class="sid">DATA</span>Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 28.2%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="KAZ">
+      <header><h3>Kazakhstan</h3><span class="meta">Central Asia · 0 sources</span></header>
+      <p class="lede">No material sovereign developments for Kazakhstan; baseline macroeconomic forecasts remain unchanged</p>
+      <ul class="b">
+        <li>No material headlines or sovereign developments were reported for Kazakhstan over the last 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>IMF WEO forecasts project real GDP growth at 4.4% in 2026 and 4.9% in 2027, with inflation expected at 10.3% and 8.2% respectively.
+<span class="cite">DATA</span>        </li>
+        <li>Government debt is projected at 23.8% of GDP in 2026 and 25.1% in 2027, while the fiscal deficit is forecast to widen from -1.0% to -2.3% of GDP.
+<span class="cite">DATA</span>        </li>
+        <li>The current account balance is projected to shift from 0.5% of GDP in 2026 to -0.7% in 2027, with KZT trading at 456.3 per USD.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Bond angle</b>The lack of fresh catalysts and stable baseline metrics should keep Kazakhstan's hard-currency sovereign debt trading in line with broader emerging market sentiment. Low debt-to-GDP levels remain fundamentally supportive.
+</div>
+      <a class="dd" href="../country/KAZ.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 4.4%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 4.9%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 10.3%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 8.2%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 23.8% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 25.1% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -1.0% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -2.3% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): 0.5% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -0.7% of GDP</li><li><span class="sid">DATA</span>Policy rate: not published by BIS for this country</li><li><span class="sid">DATA</span>KZT per USD (open.er-api.com, Tue, 01 Dec 2026): 456.3</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="EGY">
+      <header><h3>Egypt</h3><span class="meta">Middle East · 0 sources</span></header>
+      <p class="lede">No material headlines reported for Egypt over the past 36 hours</p>
+      <ul class="b">
+        <li>No relevant headlines or major policy developments were reported for Egypt over the last 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>IMF WEO forecasts project a fiscal deficit of -11.4% of GDP and government debt at 84.0% of GDP for 2026.
+<span class="cite">DATA</span>        </li>
+        <li>The Egyptian pound is quoted at 54.41 per USD as of December 1, 2026.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Bond angle</b>Trading in Egyptian sovereign bonds will be driven by broader emerging-market sentiment and existing baseline fundamentals given the absence of fresh domestic catalysts.
+</div>
+      <a class="dd" href="../country/EGY.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 5.1%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 4.7%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 13.3%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 14.8%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 84.0% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 82.9% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -11.4% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -8.9% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -4.4% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -4.9% of GDP</li><li><span class="sid">DATA</span>Policy rate: not published by BIS for this country</li><li><span class="sid">DATA</span>EGP per USD (open.er-api.com, Tue, 01 Dec 2026): 54.41</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="SAU">
+      <header><h3>Saudi Arabia</h3><span class="meta">Middle East · 0 sources</span></header>
+      <p class="lede">No material developments reported; baseline macroeconomic projections remain steady</p>
+      <ul class="b">
+        <li>No relevant headlines or fresh developments were reported for Saudi Arabia over the last 36 hours.
+<span class="cite">DATA</span><span class="flag">⚑ Figure 36 not found in any source; check before use.</span>        </li>
+        <li>The IMF forecasts real GDP growth of -3.3% in 2026 before rebounding to 7.9% in 2027, with inflation projected at 1.9% and 2.2% respectively.
+<span class="cite">DATA</span>        </li>
+        <li>Fiscal balances are projected at -6.5% of GDP in 2026 and -4.0% in 2027, while government debt is seen at 35.4% and 37.3% of GDP.
+<span class="cite">DATA</span>        </li>
+        <li>The policy rate stood at 4.50% as of September 2026, with consumer price inflation at 1.7% year-on-year in October 2026 and the riyal pegged at 3.75 per USD.
+<span class="cite">DATA</span>        </li>
+      </ul>
+      <div class="angle"><b>Bond angle</b>With no new sovereign headlines, Saudi dollar bonds will likely track broader global rate moves against stable headline debt levels and a consistent currency peg.
+</div>
+      <a class="dd" href="../country/SAU.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): -3.3%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 7.9%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 1.9%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 2.2%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 35.4% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 37.3% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -6.5% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -4.0% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -3.5% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -1.3% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-09): 4.50%</li><li><span class="sid">DATA</span>SAR per USD (open.er-api.com, Tue, 01 Dec 2026): 3.75</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 1.7%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): 1.1%</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="NGA">
+      <header><h3>Nigeria</h3><span class="meta">Africa · 0 sources</span></header>
+      <p class="lede">Quiet day</p>
+      <ul class="b">
+        <li>No bond-relevant headlines and no data changes since the last brief.
+<span class="cite">DATA</span>        </li>
+      </ul>
+<div class="note">LLM step failed (BusyError: HTTP 429 after retries: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check y); fell back to extractive.</div>      <a class="dd" href="../country/NGA.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 4.2%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 4.3%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 15.6%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 14.7%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 34.6% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 32.8% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -3.3% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -2.9% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): 7.0% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): 4.4% of GDP</li><li><span class="sid">DATA</span>Policy rate: not published by BIS for this country</li><li><span class="sid">DATA</span>NGN per USD (open.er-api.com, Tue, 01 Dec 2026): 1371</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="KEN">
+      <header><h3>Kenya</h3><span class="meta">Africa · 0 sources</span></header>
+      <p class="lede">Quiet day</p>
+      <ul class="b">
+        <li>No bond-relevant headlines and no data changes since the last brief.
+<span class="cite">DATA</span>        </li>
+      </ul>
+<div class="note">LLM step failed (BusyError: HTTP 429 after retries: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check y); fell back to extractive.</div>      <a class="dd" href="../country/KEN.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 4.5%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 4.7%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 6.0%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 5.0%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 72.9% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 73.8% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -6.6% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -6.1% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -4.5% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -4.1% of GDP</li><li><span class="sid">DATA</span>Policy rate: not published by BIS for this country</li><li><span class="sid">DATA</span>KES per USD (open.er-api.com, Tue, 01 Dec 2026): 130.2</li>        </ol>
+      </details>
+    </article>
+    <article class="card" id="ZAF">
+      <header><h3>South Africa</h3><span class="meta">Africa · 0 sources</span></header>
+      <p class="lede">Quiet day</p>
+      <ul class="b">
+        <li>No bond-relevant headlines and no data changes since the last brief.
+<span class="cite">DATA</span>        </li>
+      </ul>
+<div class="note">LLM step failed (BusyError: HTTP 429 after retries: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check y); fell back to extractive.</div>      <a class="dd" href="../country/ZAF.html">Country deep dive →</a>
+      <details>
+        <summary>Sources and data</summary>
+        <ol>
+<li><span class="sid">DATA</span>Real GDP growth 2026 (IMF WEO forecast): 1.0%</li><li><span class="sid">DATA</span>Real GDP growth 2027 (IMF WEO forecast): 1.3%</li><li><span class="sid">DATA</span>Inflation 2026 (IMF WEO forecast): 4.4%</li><li><span class="sid">DATA</span>Inflation 2027 (IMF WEO forecast): 3.9%</li><li><span class="sid">DATA</span>Govt debt 2026 (IMF WEO forecast): 78.0% of GDP</li><li><span class="sid">DATA</span>Govt debt 2027 (IMF WEO forecast): 78.1% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2026 (IMF WEO forecast): -4.4% of GDP</li><li><span class="sid">DATA</span>Fiscal balance 2027 (IMF WEO forecast): -3.9% of GDP</li><li><span class="sid">DATA</span>Current account 2026 (IMF WEO forecast): -0.7% of GDP</li><li><span class="sid">DATA</span>Current account 2027 (IMF WEO forecast): -0.9% of GDP</li><li><span class="sid">DATA</span>Policy rate (BIS, 2026-10): 7.25%</li><li><span class="sid">DATA</span>ZAR per USD (open.er-api.com, Tue, 01 Dec 2026): 17.39</li><li><span class="sid">DATA</span>10-year government bond yield (OECD, monthly average, 2026-10): 8.94%</li><li><span class="sid">DATA</span>Consumer prices, all items, year-on-year (OECD, 2026-10): 5.0%</li><li><span class="sid">DATA</span>Consumer prices, food, year-on-year (OECD, 2026-10): 1.1%</li>        </ol>
+      </details>
+    </article>
+  </div>
+
+  <footer id="method">
+    <h4>How this brief is made</h4>
+    <p>Each morning a Python pipeline pulls headlines (Google News RSS), IMF World Economic Outlook forecasts, BIS policy rates, FX rates, 10-year government bond yields (US Treasury, OECD) and inflation by component (OECD) for ten CEEMEA sovereigns and six global drivers. Country deep dives add annual World Bank data on economic structure, labour markets, trade and remittances, computed directly with no language model. Every story is filed by economic concept in the topic archive, and each Friday a weekly digest explains the economics behind three of the week's stories. Headlines are ranked for bond relevance by a transparent keyword model. Changes since the previous brief (rate moves, FX moves over 1%, IMF revisions) are computed directly from the data. A language model then writes each country summary using only those numbered sources, and must cite a source for every bullet. Before publishing, every figure in the text is checked against the cited source; anything that does not match is flagged ⚑ rather than removed.</p>
+    <p>Generated 2026-12-01 23:52 UTC. Research tool only; not investment advice. Headlines are third-party content linked to the original publisher.</p>
+  </footer>
+</main>
+</body>
+</html>
