@@ -1,0 +1,1924 @@
+[
+ {
+  "date": "2026-12-07",
+  "iso3": "USA",
+  "country": "United States",
+  "group": "global",
+  "headline": "10-year government bond yield fell 5bp to 5.08% since the last brief (US Treasury, daily).",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "10-year government bond yield fell 5bp to 5.08% since the last brief (US Treasury, daily).",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Trump urges Fed to make sharp interest rate cut (VOV World).",
+    "sources": [
+     "USA-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Trump turns up heat on Fed, demands \u2018giant\u2019 rate cut as inflation refuses to cool (The Economic Times).",
+    "sources": [
+     "USA-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the \u201canchor of global asset pricing\u201d is beginning to loosen. (Moomoo).",
+    "sources": [
+     "USA-3"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [
+   "10-year government bond yield fell 5bp to 5.08% since the last brief (US Treasury, daily)."
+  ],
+  "articles": [
+   {
+    "id": "USA-1",
+    "title": "Trump urges Fed to make sharp interest rate cut",
+    "publisher": "VOV World",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNam1Ub0xLYldFckxqMEwtYWFxVHd6SXpWTjVyVEVpMmhUYnRSYVZ6QVRhWnpUNm1fN25TTlFvcGtIRE5Qa2M0V3dvejVMSnMwRTN1OHpSMEl0R2dvWkpWSDVzR1drNjN4RGtfQ2prY29UdTE0T29Ca3NwOTJWVy1ub3ZVUndCV0czSV9OZ2lB?oc=5",
+    "score": 6.33
+   },
+   {
+    "id": "USA-2",
+    "title": "Trump turns up heat on Fed, demands \u2018giant\u2019 rate cut as inflation refuses to cool",
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUFFvemxUX29JblV5M1FOcmxFcDFPQ2VZcGlPaWFfNl9ENVBWcHB2SG5vaXRaUVdLTHdYS1V6UkNCaGwtT1FhcEFOci16a1JWZjZ6VWVIcl9MMm0ycUpxUGVVdDlWQTBTQ3VWa0NORTB5T2IwSkJ4U1FPWWJMQVMxMDFWbzk4UFk0dVQtenZmQS1mNlBHMzlUWS1ZRnJJelB6TlRiRWo1QWkzV2IycUR2TG50a2J5dGpYUUhHVGhyY3dnMW5XbDZYVGVFN0E4Vjd0dkdEakZlVG5FcE9oOWFIaW9MVFlYOUVpd3VISXAyU0NfaTht0gH6AUFVX3lxTE1GSTVBWlpQeVdXREFLdXA5THJhNzZaMGZIVm9aaEd0TFFsTE1zV2s4b2EwTVMza0pzaVVfQXp6T3RQamQ0ZzAwcTI0RS11emFDUEp2MVdnWjV2czRKTVNKZ1VvQ0ZFV2MtVVNZVk5JY0hZMWoxUW1CRUdwbVR3Zk13YnVMVVM4ZTNYRnVHbTBVYlV4WTVHVk0tTEswTmNmTlMyQ1E2VFY2Y3UxVmdoaHR5cnRBd3AzSjl2UFR1clBWY0pueFhpc0JTMy1FSUFCN2FJSE5iOC1NWExjUXlRTVNSUHdUNFUwdDhOdkE0VmN6NGJQVnZGUW1Yd2c?oc=5",
+    "score": 5.56
+   },
+   {
+    "id": "USA-3",
+    "title": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the \u201canchor of global asset pricing\u201d is beginning to loosen.",
+    "publisher": "Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2htUVREd0VIY2NqcDc4YUtydGVkMF9lanBQQk9iV01Fa0NtY1Z2MTFCeDgzc2YxdFBnQTlSczBleGxodnFLQnZVajJiUWJGUlA5RVdSaEJPbUpwbFp2czRTSHlMNTkyTFBjQ1ZkMDdpNHdwNlk4YjNZQ2V6SDJINWpRMVBZWjNvSlB0NnNyS2p1Z3RCSnEtM3pn?oc=5",
+    "score": 5.53
+   },
+   {
+    "id": "USA-4",
+    "title": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower",
+    "publisher": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
+    "score": 4.89
+   },
+   {
+    "id": "USA-5",
+    "title": "Rupee, bond yields to react to Fed rate decision and portfolio flows",
+    "publisher": "Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkdTSElsRVRad2NzSXNPNEYzSUVMOXlnVWlIbnA5ODIwNnQ1R0M4Q3N5SDVnRGtLLWFvM0ZPZVp2aFhOcFlIUUtCLWh5YTV0U0xWcFBkbEpYTmo0Z3p0QTlpVUtOTmlEcnBwemNnMmdWbFpicFZTVFRSbUJ6Y3BqcnJfRXpxSE1fdXhNTnlvamZQTVlzdjBzNUd0VQ?oc=5",
+    "score": 4.7
+   },
+   {
+    "id": "USA-6",
+    "title": "Gold, silver price outlook: Can the recent rebound continue? Key levels to watch as Fed decision, US inflation data loom",
+    "publisher": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcVZQT18zWU4xSlhBN1FHeENVZDZGUnJuSDE4eTBUQnh5VnlJNy1reXZRMFVUdnNsZ2ZWa0gtejBDUHM2WGNvZDk1aWEwUjlHa1JxYjZGNFEwSGJESkJxdWFXRWh6WGxXMWVBX3c0d19MOUhEdGNKeHBYakJiWHVyZ1NaTmtTZkR4YkpKLXJhbGVxV29QbG5IcFZ5LThWeGZpejQ3bEc5WUxvckloOU9IdGJMWFhITVpYMExHVnFmSXNDb2lSTUVRZWxVbzh1UWNuU3VPOFlIb0dFWF8tTGNhSk5mSlVlaTd3TkluMGlsNHNfVy1TNVhlS3lUaDJadWZqVnNBd1B5X3pTMXpZT0s3cy1B0gGXAkFVX3lxTE1PZVpBN1ZNVzFRem9HaHg1UllzMlBKSlRPZnV0RGstWnVZLVNpSGVUbFdUcDRZZXJXUnVXUlRPbkJmdHV5b05QRXZ0WWpXMzRtd0p2QkQ0TVFkQTVhZWVYR0U2RXE3dGE3eWV1SC1zVU9tbmZ5Z1l5U2tqWlFZZ1Zvcjk5MVRSV01vZGtKNk9SX2lXeHlocGZISnJHM0ttZ3VEV3Y3eWpqVXhMV19PczEzY3ZlelkxcDl6RmhKb09nN2JTb09INlFJMVpNS0VvNHVEbU9GdEI1SkdoNEpVeHI1OUZBLWN1VElEX21Sa01fLWxQQ3A0V0tOSU9sVk5vdUk5OXl0SWFoRU95eWotVlRLZE5Oa1Fpdw?oc=5",
+    "score": 3.91
+   },
+   {
+    "id": "USA-7",
+    "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+    "publisher": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
+    "score": 3.87
+   },
+   {
+    "id": "USA-8",
+    "title": "Fed: Why Another Rate Hike Looms Despite Declining U.S. Employment",
+    "publisher": "Id\u00e9al Investisseur",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDlqd3dPSGxUODNUMzBOQ1Y3azdSVHFSTkVWcG02VHBwMjNZOE5MS3Zkb2x3djdWOU9SRk5wZm9nNng3UjdBYkVSa0J6emtTQXZHR0V1OGprcF9VMnNZMXA3Z0ZwVER6QmpZaEotdlpDRU9jdVVrMnpRcTVGdFF5S1ppSHM4LXJtUHlXMHVuRlNvWXN1THF2enZpOU1Va0JJTWVQVXJ5cjVYaHBoNkV6a2h3NWJ2TDRINkdyUg?oc=5",
+    "score": 3.85
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 2.3%",
+   "Real GDP growth 2027 (IMF WEO forecast): 2.3%",
+   "Inflation 2026 (IMF WEO forecast): 3.6%",
+   "Inflation 2027 (IMF WEO forecast): 2.8%",
+   "Govt debt 2026 (IMF WEO forecast): 126.8% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 128.7% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -8.5% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -7.8% of GDP",
+   "Current account 2026 (IMF WEO forecast): -3.9% of GDP",
+   "Current account 2027 (IMF WEO forecast): -3.8% of GDP",
+   "Policy rate (BIS, 2026-11): 3.88%",
+   "10-year government bond yield (US Treasury, daily, 2026-12-03): 5.08%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-09): 3.7%",
+   "Consumer prices, food, year-on-year (OECD, 2026-08): 2.2%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-08): 2.5%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "financial-markets",
+   "inflation"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "DEU",
+  "country": "Germany",
+  "group": "global",
+  "headline": "German yields largely steady ahead of central bank gauntlet By Investing.com",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "German yields largely steady ahead of central bank gauntlet By Investing.com (Investing.com UK).",
+    "sources": [
+     "DEU-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower (WSJ).",
+    "sources": [
+     "DEU-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "ECB Rate Hike Next Week Shouldn\u2019t Come as a Surprise, Nagel Says (Bloomberg).",
+    "sources": [
+     "DEU-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Bundesbank chief backs ECB rate hike as German economy proves more resilient than expected (Business Upturn).",
+    "sources": [
+     "DEU-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "DEU-1",
+    "title": "German yields largely steady ahead of central bank gauntlet By Investing.com",
+    "publisher": "Investing.com UK",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDRkTGNRZWthczRIMWNVZXZCX245LThlMUhTd2d4am51blJKU0xjM1pTSG12QVhFNm5BTWZjWG9jRVpTQVZxNENmTF9FVGdSRENLanlQNUdDX0ttN0xkbzhyVXdnZGJwNHhBVXZ3NTFiMmNxSV9NWTdmOFRBT09ZQ3NRLXhqUHpabUl1Mzd6dEZ5UFVyYmc3RTZzNnpUbERQOTJ1c3liNXdnQTNq?oc=5",
+    "score": 5.3
+   },
+   {
+    "id": "DEU-2",
+    "title": "U.S. Treasury, Eurozone Government Bond Yields Turn Lower",
+    "publisher": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
+    "score": 4.89
+   },
+   {
+    "id": "DEU-3",
+    "title": "ECB Rate Hike Next Week Shouldn\u2019t Come as a Surprise, Nagel Says",
+    "publisher": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUxfWVI0Rk91Yk05TzJjZ0xIckcydE1jNG56MUdWV3JTcEhLMEhyelVwZmdMMl90Y3I3V0JUdmwwdzJjVE9HVmc4RVFqMmtpeHFaa05oSW9uVTdySkM1MVpXZHR1bzRUcWE5Z0ZaV2V0ZWE3MV9BUE1TQzZmcmNXRWpYbElXU2Y2X1pXa2xWY014d1JjZ1I2UGRyX2lCVEF3d05OVjhYUFhTWm9hcXlqcXpCd00?oc=5",
+    "score": 3.84
+   },
+   {
+    "id": "DEU-4",
+    "title": "Bundesbank chief backs ECB rate hike as German economy proves more resilient than expected",
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHVDQlllU1oxbzRqQS1uSDBGUWpVOTRDUlRsREJMVXZtRUVCOVhZZWlkeHNsOF9fOEhiV2Z4cFFJUEYxVWxtVzkwU25uUjY4MTVvYTBlWWltOHRSS3lQcTNxSkd4M2ZpNHVQUmJVVG1yMHNXaW9vZ2J0UkhaV21KSkQzZDdyaHNqaFZLVldiNXRReTFHeUtXaXBxYWtEaHFhWGhOemhZbk1yM2lQRHlVRktoclZUckZsQURYUVlsU0Mtdw?oc=5",
+    "score": 3.84
+   },
+   {
+    "id": "DEU-5",
+    "title": "Bank of France chief sees possibility of another ECB rate hike this month",
+    "publisher": "\u0633\u0627\u0646\u0627",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGVDlldjdsTUlNQS1iR3oteE9hcHpuanFsdmJDVW1taEd3dzg1UkJQZjlseG5kcm5FSm9TSlluTWprR09yM25nTDRaMWI?oc=5",
+    "score": 3.81
+   },
+   {
+    "id": "DEU-6",
+    "title": "EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook",
+    "publisher": "Equiti Global",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVW9sTmhtc0VKYmtnUjIwWVZMT3ZQLV85ZmNleVptUFR0RjVJMzVjYVFkZXczRkQ0Mnl3SE9NZ21vcGpTdFJZY3Q2Ylhkek5XYnRVUGNySnZVQ3BDMW03dFJHbUxXa3p0Ymh2b1JkNDZydHgyMERrWTBEa3FWaE5DU09xVWI3aFRzZV9JUXhXaUVCOTFJWXc?oc=5",
+    "score": 3.78
+   },
+   {
+    "id": "DEU-7",
+    "title": "Who is the \u2018owl\u2019 set to lead the European Central Bank?",
+    "publisher": "Spotmedia.ro",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVR4RVd5UWRBUjZucEdWeFYwbkhDQ2JSQ2tGdExwQlFQaWJSVkNlMlFSdktrN0pDWGE4QUtfbkxUSGtBcUVFdTZfaVo5WHUzNU9wUG0tM1QwNXpOTHdxMmtLV1lnQlh4MHRqRWd3SkNqU2NLNmV5dld5ajVKa2E0VUM0RlBzc2VMWkZGbTNyeGxHZ1Bx?oc=5",
+    "score": 3.38
+   },
+   {
+    "id": "DEU-8",
+    "title": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
+    "publisher": "www.christophe-barraud.com",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPaFloQlZBZlh6VGpENm1lN081U1lUZlVZT2VWVlVIZmtjZDFXZ3Y2NlZ0cXVhWmM2cDRUYlpwdEtmUm1TZ0dlNXhZc1Nmel8tNUlNekJVcUVndURFRnlWVHRwbHk0SG9qQ3FhUzlHRGptQ1U4YU1tNC1JUW9NWWNEajhCeGRaZW1mazhXcE5NdDFscFJmNy1QZmw3RjFZdlF3UXlfdUhDdklydWdPcmtsOUUweVIxcVd1SVgzSlJ3eWpUcEtxRENKX2dnQko5TmlMd2tNS1dTcEN1a01jLTFtTmhXcEtPM2tnMXpwQzNRQWEzb2NEc0pNWU9qcXluRXhQSmNfYUhLa2t2a1p4V2Jj?oc=5",
+    "score": 3.12
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 1.3%",
+   "Real GDP growth 2027 (IMF WEO forecast): 1.1%",
+   "Inflation 2026 (IMF WEO forecast): 2.7%",
+   "Inflation 2027 (IMF WEO forecast): 3.1%",
+   "Govt debt 2026 (IMF WEO forecast): 64.6% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 66.9% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -4.3% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -4.6% of GDP",
+   "Current account 2026 (IMF WEO forecast): 4.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): 4.2% of GDP",
+   "Policy rate (BIS, 2026-11): 2.50%",
+   "EUR per USD (open.er-api.com, Mon, 07 Dec 2026): 0.9242",
+   "10-year government bond yield (OECD, monthly average, 2026-11): 3.30%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 2.9%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 0.2%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 2.3%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "financial-markets"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "FRA",
+  "country": "France",
+  "group": "global",
+  "headline": "10-year government bond yield fell 7bp to 4.82% since the last brief (OECD, monthly average).",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "10-year government bond yield fell 7bp to 4.82% since the last brief (OECD, monthly average).",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "French bonds rally narrows spread over German debt as Lisnard hopes lift sentiment (The Economic Times).",
+    "sources": [
+     "FRA-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The OECD upgrades its global growth forecast but warns of risks stemming from AI, inflation and debt (Informat.ro).",
+    "sources": [
+     "FRA-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Bundesbank chief backs ECB rate hike as German economy proves more resilient than expected (Business Upturn).",
+    "sources": [
+     "FRA-3"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [
+   "10-year government bond yield fell 7bp to 4.82% since the last brief (OECD, monthly average)."
+  ],
+  "articles": [
+   {
+    "id": "FRA-1",
+    "title": "French bonds rally narrows spread over German debt as Lisnard hopes lift sentiment",
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSmNQdWtYV1dETUx4eG5HVkkzc0dsSHFKN1AxOVdvQWxEb05DY0h2cEFEUS0waWg3QUdNdDBDOXpDNks3Ymdxd0dMRmxaby1QMlpLck9IUXNLZUxxZ3plbjBwTE1LMWE2TV81UUJtSXB6MGZJTWd2MHA5LTZsb3lnMTdwbDJURzZKSW54ekJ1dUVXa3B1MnYwdWVKOFpZZEYwS1F5STllSDRUOWMtMkowczNJMzFkOHVNM254d1RkNVZYV2dTZmxjWTJ4SU4yaS1uQ0hhVDVmSVFtUDNESXFZaDVHSFVLcTJqR3VMcDdxaEd4TEJHMkpvZzlOdk9YNXBvUFHSAYcCQVVfeXFMTXY0Y3VXNmxiMXVwcnROaGp6WlVHWlBIdGZRMGxSQUlQRFJCNTRMdk9xQThTdUVxRTBWWVhYZk1GUEpySkYtYUhNMVJvbzR3N2xwUkZ5NUsySGxHQ2MyZDBWbGFPUlRNM2N2d0RLc2hBdEJ5c0loaktGZXQ3bG5BNmE0NG9TaUFvVElLd3NKV285NUgyTlgzd1RKY2NUUldJNHlMWDVZOUtYX05aandaNDNOWDFfaHFKaWgxY0NhY1Z6aGpGR0RVdXNsRUpjdG5aeUF5TThMaHQ0emU1LThWSnFxd1FvTGMxVGp5Zlc5RkluVlNhc3pmODB6eHNNM09rUlNCOGMxT2M?oc=5",
+    "score": 6.82
+   },
+   {
+    "id": "FRA-2",
+    "title": "The OECD upgrades its global growth forecast but warns of risks stemming from AI, inflation and debt",
+    "publisher": "Informat.ro",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEYzbTk3VGl2MFhUTlJzU0dUd2ZDTEwyVVBPQ29UbTVyRVVTTmxUNjNOaXRyUHZwV2lnRlZmLUlpaGxuTnBwanV0TnhYang4NjlUa2JvMUlwSHh6MExwcGpxWjBFYUhvZjg2R2ZXVy1YMjJEbEU0OHl6cFE0SW5DeVNVVjFzODBLeXA2Uk8tSnU?oc=5",
+    "score": 5.1
+   },
+   {
+    "id": "FRA-3",
+    "title": "Bundesbank chief backs ECB rate hike as German economy proves more resilient than expected",
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHVDQlllU1oxbzRqQS1uSDBGUWpVOTRDUlRsREJMVXZtRUVCOVhZZWlkeHNsOF9fOEhiV2Z4cFFJUEYxVWxtVzkwU25uUjY4MTVvYTBlWWltOHRSS3lQcTNxSkd4M2ZpNHVQUmJVVG1yMHNXaW9vZ2J0UkhaV21KSkQzZDdyaHNqaFZLVldiNXRReTFHeUtXaXBxYWtEaHFhWGhOemhZbk1yM2lQRHlVRktoclZUckZsQURYUVlsU0Mtdw?oc=5",
+    "score": 3.84
+   },
+   {
+    "id": "FRA-4",
+    "title": "Who is the \u2018owl\u2019 set to lead the European Central Bank?",
+    "publisher": "Spotmedia.ro",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVR4RVd5UWRBUjZucEdWeFYwbkhDQ2JSQ2tGdExwQlFQaWJSVkNlMlFSdktrN0pDWGE4QUtfbkxUSGtBcUVFdTZfaVo5WHUzNU9wUG0tM1QwNXpOTHdxMmtLV1lnQlh4MHRqRWd3SkNqU2NLNmV5dld5ajVKa2E0VUM0RlBzc2VMWkZGbTNyeGxHZ1Bx?oc=5",
+    "score": 3.38
+   },
+   {
+    "id": "FRA-5",
+    "title": "Incoming ECB chief stresses need for sound fiscal policies",
+    "publisher": "France 24",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVJQX1hfQW55a2pDSjlwSFA5UXl0Z2hMTWs1TjJ3UTQ1ZUNwQXV3bzV1Z2Z5Z2J2UUpCNFJGMkpGdlFTODAybGJfYUJfak0zTXFvbVZKYnE4bXFXMlc0MkEtMUZ0Ti02dVpJRmxnSGwyUlpyaktNNG4yQk1PaXllMWYxU0wyRi1lU0lpaklqeVVlSDNrTnBtSW0zNk9XcC1uUDJOUWhxemc?oc=5",
+    "score": 2.99
+   },
+   {
+    "id": "FRA-6",
+    "title": "Dollar Index Falls 0.18% on Weaker Treasury Yields",
+    "publisher": "Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vR0RWNnVIOE1KWmdpdmEtOUpoUTR2NlhsMzNJaFdRc25OZTlPZ3hXUkFyazVQaVZ2YVpKOHRMTVhPaUVhZXczQXppSHZmWE1hb18xOUh2UG9DbThMYjJveGVfbXFrVWlPMlNfTl9LdmZBUUd1S1poVG5uaXlHdw?oc=5",
+    "score": 2.97
+   },
+   {
+    "id": "FRA-7",
+    "title": "France's Le Pen says a 'bad' 2027 budget is better than no budget",
+    "publisher": "Idaho Statesman",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQXRzaU9nTHJaS21GTmIxaGp1ZHh2aF90bnFNRENQYkcxVEo2N0FtRm5GZVFUYzZVMHBkVUh0UWFuMnlyVVdmZFNab3pnM3FCbXBjRXlUM3Q2VWVNX0J3cmNEYkFLS3dvN210Y1FqRGRIYmJZS3lpTFQ3OWd1RUhXMXRR?oc=5",
+    "score": 2.87
+   },
+   {
+    "id": "FRA-8",
+    "title": "Le Pen Signals She Won\u2019t Topple French Government Over Budget",
+    "publisher": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGFNSVpMTFYybHRmRFdMNEJxNXozY3ktX25kNW50S3NTZUlaUXZrNUx2dEdCV3ViX2pibFE4YUZaQ2NBOHJqWWhvaGJ3eGJBWTlmbVp0RmU4c0hqd1ZyZEUtNTVfS01veEQzYVNwMmxQbnJINGJna1FXSWlQR18ybjhHdFdRRHBKbUUzVlhsSjI3T1h6SDVlMUYxcWxTdy1zNkpXcnBjODBvX0ZGa2pvRTFB?oc=5",
+    "score": 2.85
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 0.4%",
+   "Real GDP growth 2027 (IMF WEO forecast): 0.7%",
+   "Inflation 2026 (IMF WEO forecast): 2.4%",
+   "Inflation 2027 (IMF WEO forecast): 2.2%",
+   "Govt debt 2026 (IMF WEO forecast): 118.5% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 120.4% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -5.4% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -5.2% of GDP",
+   "Current account 2026 (IMF WEO forecast): -0.7% of GDP",
+   "Current account 2027 (IMF WEO forecast): -0.2% of GDP",
+   "Policy rate (BIS, 2026-11): 2.50%",
+   "EUR per USD (open.er-api.com, Mon, 07 Dec 2026): 0.9242",
+   "10-year government bond yield (OECD, monthly average, 2026-11): 4.82%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 3.4%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 1.3%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 1.7%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "financial-markets",
+   "inflation"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "GBR",
+  "country": "United Kingdom",
+  "group": "global",
+  "headline": "Policy rate raised 25bp to 4.00% since the last brief (BIS).",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "Policy rate raised 25bp to 4.00% since the last brief (BIS).",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "10-year government bond yield fell 14bp to 5.20% since the last brief (OECD, monthly average).",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Top Tory accused of desperate attempt to shut Labour up over role in Liz Truss\u2019s mini-budget (The Mirror).",
+    "sources": [
+     "GBR-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Inflation expectations rise again, piling pressure on the Bank of England (Mortgage Professional America).",
+    "sources": [
+     "GBR-2"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [
+   "Policy rate raised 25bp to 4.00% since the last brief (BIS).",
+   "10-year government bond yield fell 14bp to 5.20% since the last brief (OECD, monthly average)."
+  ],
+  "articles": [
+   {
+    "id": "GBR-1",
+    "title": "Top Tory accused of desperate attempt to shut Labour up over role in Liz Truss\u2019s mini-budget",
+    "publisher": "The Mirror",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbWI5TEllTUhYOUxUVWtkTWNzTV9fd284dklNUTZwRGFiZXRDblE5d0NpbGpXQjAtd0lSbjlWTXhlaDdNUlk1V0dka2N0QkRfb1NZMG1ud1lQUjZDaG50MzhvQl9VX01GZE5uT2JXMGlOY2xVNWJlOTIxX3QybXNWUmZ6dWI1TlZjT0llNdIBkgFBVV95cUxPY2VjaXc5ZFlOM2FTdGZNb1FkT3hSa3RJb3YwdzAzTldTdnJlM2tlQ0ZXUnhrbkZ4WVZXUkg0WVYwb3lfS1BEQ3Z0LWlObnczQ3doamZubDV5UGU4Y3AwcE5venZUb2hkN1V4bVZIZVRRemNBVHdYYTJqWDdUU1lZMkZpQ2w0blYxVGkwWnFTX0FrUQ?oc=5",
+    "score": 2.98
+   },
+   {
+    "id": "GBR-2",
+    "title": "Inflation expectations rise again, piling pressure on the Bank of England",
+    "publisher": "Mortgage Professional America",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmdsSnZNeUxDV1VaSmJtLWRvcTR1SUc0NVNMaXNzMmJoTE00SHFrWGoxTGc4N2xlX2pWQnVwMmp3QzRvVzdTN1p0WmFUWmhSNDFqSkxkRG5LSmw2N05jNldVNVR1WXBSZld4bnJtZ2tldV8yR3ZhZDI5RGlJUDJoUFJGcF9La2hoYjNJdnhUbUVtUEduaGFNdGlJd1lOT0JGZk9JZDBVLVZiWGx2RTYyallFOG9qZHFOTWVDNVZmWWJuQWhMMXhKbEFRZXFneHBMa1Iw?oc=5",
+    "score": 2.91
+   },
+   {
+    "id": "GBR-3",
+    "title": "Fed Decision and US Inflation Data Put Dollar in Focus: Sterling Update",
+    "publisher": "FrenchEntr\u00e9e",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRy1jNHNQbjJaQzBEaFNtTXF4bmExY1VJMkx1bU1lQVEyN2c2c3hfME5KWVg3X3RDWmJMd2pVWWZKbnczSXlyRGxnYzdUOFU0dzNUMnJUVUNwdUVaZ2NzZ0NWWk1FVVkxZFpjRjVLVjVtSEExUzVqakc4MnUtV1M5a05sQmxPYnRUSjJ2UGhNOEtYcU90R0JJYno2M2Z6TzY4ekdXUVZCenhUUVFlenJZamNKdThDTFpzWkNiZktFd3hMUzJk?oc=5",
+    "score": 2.84
+   },
+   {
+    "id": "GBR-4",
+    "title": "Patrick Hurley calls for Radcliffe-style review of how Britain runs its economy",
+    "publisher": "www.labourhome.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdzlPSHFsaHI5M2hKeko1eURDcWhBRTB2Sk9oNTJEVVNjbG9yeEVLYkE4MlotcVMzeXlpY2Nxb1dKbUFkZmVCdGJGa0lDeS1yZnFKVlZINTcyU2t4OFlVT0FIWmNBMmpTRFBjWktjTUxCLXR0ZnBfSEFuQ0pMSnN2clpCZ3Y0M1ZSenZ3OUc2WUw0VVJsdW5sTGxmbXVXc2l3X3lxUXByQ3BRUzJu?oc=5",
+    "score": 1.86
+   },
+   {
+    "id": "GBR-5",
+    "title": "UK Markets Brief: Stocks Hit Record High as AI Reinvents the Rules on Growth",
+    "publisher": "Morningstar",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQlhhMnk2Q243eGlFcmxaMldLYVZLQjZUWGNlWW5fMzd3TUpzRkh1VjN1bV9ZQ1ZnYXRrTGpQdjZXOWZkX2I3dlpMemk2ejZwQzhsN0hfaFFBUldIM2tHbThnTC1rMzlOQkpwWkF4Tno5SkJ5ZFd0RVQzU0YyM2tzb2gyRnR5YUcyMXN4ZktPTFJSUnBnRjJ1bjRPbWU1OF82TVRDbkdVNHllOW5EZG1N?oc=5",
+    "score": 1.8
+   },
+   {
+    "id": "GBR-6",
+    "title": "Trump Administration Shines a Light on an \u2018Intriguing\u2019 Fed-Treasury Idea",
+    "publisher": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
+    "score": 0.99
+   },
+   {
+    "id": "GBR-7",
+    "title": "House Prices Nudge Higher In November But Remain Down On 2025 Levels \u2013 Lloyds",
+    "publisher": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWjJ5eHRDdFVkNkVldjJJR3FqRVlTdTVMc3VEN3NPbzRPYUlMY29SYW1iY05feGZuX2FRcGpDQUJXVUxtUkNaeDNRTXMtRDdZLXB3eXhNXzFfZXJHLW5mdThpZEkyVWlQVGtoN2d6aVBLd0tYQUVodWVaNVhFcWZucE5DeDBuandDeXVF?oc=5",
+    "score": 0.98
+   },
+   {
+    "id": "GBR-8",
+    "title": "Right time to examine Bank of England\u2019s remit",
+    "publisher": "The Times",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN09VNEJhXzUyOG15dmhpVHJRY04tZktJcUExNFd0MXFobk5yTWhMVkpEZDlBUXN4X2tzQ2JqY29faGY5VDQwQUxlMlZpMG5fSG9DSHlMZktESDRWbzZBQmdKNk1rT2dudWRCdTd6UE85RDZCZ0ZpbVMzcGxHVGxzWHU5amMxRTdDRUt0TEUyaVJpc2JOczdDX2RjZGtXREFr?oc=5",
+    "score": 0.97
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 1.3%",
+   "Real GDP growth 2027 (IMF WEO forecast): 1.2%",
+   "Inflation 2026 (IMF WEO forecast): 3.3%",
+   "Inflation 2027 (IMF WEO forecast): 2.8%",
+   "Govt debt 2026 (IMF WEO forecast): 102.0% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 102.5% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -3.8% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -3.0% of GDP",
+   "Current account 2026 (IMF WEO forecast): -3.3% of GDP",
+   "Current account 2027 (IMF WEO forecast): -3.2% of GDP",
+   "Policy rate (BIS, 2026-11): 4.00%",
+   "GBP per USD (open.er-api.com, Mon, 07 Dec 2026): 0.7703",
+   "10-year government bond yield (OECD, monthly average, 2026-11): 5.20%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 3.7%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 0.9%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 3.1%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "financial-markets",
+   "inflation"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "JPN",
+  "country": "Japan",
+  "group": "global",
+  "headline": "10-year government bond yield fell 11bp to 2.64% since the last brief (OECD, monthly average).",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "10-year government bond yield fell 11bp to 2.64% since the last brief (OECD, monthly average).",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "The Bank of Japan is approaching a rate hike again amid inflation pressures and a weakened yen (\u0627\u0644\u0645\u062a\u062f\u0627\u0648\u0644 \u0627\u0644\u0639\u0631\u0628\u064a).",
+    "sources": [
+     "JPN-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "BOJ poised for 31-year high rate hike amid weak Yen pressure (The News International).",
+    "sources": [
+     "JPN-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Japanese Yen weakens as bulls shrug off BoJ rate hike signals amid reviving USD demand (www.tmgm.com).",
+    "sources": [
+     "JPN-3"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [
+   "10-year government bond yield fell 11bp to 2.64% since the last brief (OECD, monthly average)."
+  ],
+  "articles": [
+   {
+    "id": "JPN-1",
+    "title": "The Bank of Japan is approaching a rate hike again amid inflation pressures and a weakened yen",
+    "publisher": "\u0627\u0644\u0645\u062a\u062f\u0627\u0648\u0644 \u0627\u0644\u0639\u0631\u0628\u064a",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRzBXSXhweUxDbS1ma0pXX2wwb3duQVBUWmRQb1h1dVotTlBISm9LaWRuZ3pLRVdEY1prYUdnZkU1dTFQUWlnUEhIVGp3bEl6a0E0bXBDbldYVmZxa3BzS3lsWnlqOTV6NG1ka1hZYUkzSzlQUjNybmpWck1waUtOVDdqdWlRSEk1aW1Hd3hyNEg5dUk5bFRrMUdEcjJTZ2NSRlk1Q2g4WTRHaXpfVjVmWEF0ZVdJc2FVM2hqWXRLSEVCV3d0ajByVjViOFNKMW8wNWliME1oZHotWXg5bWtmSEZ3bUUwQjA?oc=5",
+    "score": 5.77
+   },
+   {
+    "id": "JPN-2",
+    "title": "BOJ poised for 31-year high rate hike amid weak Yen pressure",
+    "publisher": "The News International",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkFRYTB5b2JRZ0xORGxaSm0yN0g0dkh5ZWlhWUd4NDd5c2NmN3VxTm5pdFZncFFUMS1vS0FQN2hsNG0yQ1pPdjF0eFl6WGpjTXJBbFl5Q3VzOG9KR2o2V1JYMmZJMXZ6VVA5VGI5ZG9IY3A5R1VwaHB3N1E2LXFtQk5GeWdwcGFsalFmY0VRS2xkVTlvRHhwekR0VnBGTXI5R1gwTNIBoAFBVV95cUxQYWFraEVtYlpCS2N2LUNPWHdqcWg4WnVEZnFvQWJkemhLZlR3Y0p4ZHZBX09rc21pTVo3QURwLVh2Zk1ZUjFGb2tBZ3h3WE9rYVVFc0Vnb3pCRzlaSWpuV0F3ajZLNS0taWM5OVUxRlZiakZ5c3duR3R0WHhrLW9aYkJGM3gydEFpWEVKX0RhVHBjXzltS2R2Xzd5eS1rSmNn?oc=5",
+    "score": 3.79
+   },
+   {
+    "id": "JPN-3",
+    "title": "Japanese Yen weakens as bulls shrug off BoJ rate hike signals amid reviving USD demand",
+    "publisher": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT19ydjBlZEpwUWJKQ0VURFNFN0dKc21BYjRVbGttdy1yYkZNdzU1SmFJNkwtTklLQ1BRamMzeWtoRGtXNWVJVUo0dko2d0M5RGNwOUIxZ2EyRC1qYXJQYzAwcktmZTBGZ1F1ZWFJOTdkS1g2OXlwZzdBLU15V2N3bUM0X25WTTdqT3BoVWhTY2N4dXQtTU1tWTVZd2d5WlQxd1hTYUNCWGszTkl4bDFIMG9qLUQ4eHJfcTdvd1haVUttd2hpUXljbDdZend4STR4R3l3a1lEMmtNMWxTcmhSQTUtWDFvOVU?oc=5",
+    "score": 3.59
+   },
+   {
+    "id": "JPN-4",
+    "title": "Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil",
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU25yNzc3WDN4RXdzdEpIb25xZTdZT1RUVGVxQkI0WUNyNndvTEdKSFItV0RZel9qZ0hmQ2VOdnUwSm9zLUNlbnN1NHc0RUpINlkwNFBEeUlmNGRfLXdvTXM4UDNtNXJkcmZycmFpMEdPUUIwTHFqS2VTcWR2OWxiYXN5Y1pWR0tJTGRwSUFsY2ZnUXJ3RWxZc0FrdVNIcFUtZFNwZWQ3WDFrQ1QzMkFxNlNmTjRXekFQcDcxNFV3Wmxici1oZTQ1UUJnNmFjQVgzY081bjdINUZxeW14Qzduc1NnYkpGVVJKSU9j?oc=5",
+    "score": 3.33
+   },
+   {
+    "id": "JPN-5",
+    "title": "Bank of Japan Signals December Rate Hike to 1.50% as Yen Weakness Persists",
+    "publisher": "kalkine.com",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQVJUbEQ4bHRJZS1GNDVaZ2M0LVI5NnRRcGlrcEJndUFUT3lISnZad2tjUlZoQ1BwS0ZzZ0pYdEhPLTJZUllKWnlQZVRfNHFzWEc1SUVlQ1I0NHBZT05UcmsySjNhMHo3bkZ6aC1XVTVTWXRlUkNBdEthVFlMdl95R3drakpvTDVwMXBMQ0ZZVU9TNVA3cWRmU1l4dG5OZ3NZdEdTb1A0d3JqaXJFRWxB?oc=5",
+    "score": 3.31
+   },
+   {
+    "id": "JPN-6",
+    "title": "BOJ set for 3rd rate hike this year, to 1.5%: sources",
+    "publisher": "Japan Wire by Kyodo News",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2Jkd2NnZ2ZqaERHcUUxcTFyWmEzVXdwSXEwZ0ZLck9TQ1Q1VkxRZlUteHBuWHh2eUpjam5nQzVsQjNhV3cyd25oa1Ezejdoc2ptWEhDVjZBZw?oc=5",
+    "score": 3.2
+   },
+   {
+    "id": "JPN-7",
+    "title": "Bank of Japan plans December rate hike to 1.5% as weak yen raises pressure on policymakers",
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZG9fTVI5Q2k2d1ZmNVhwMVZGZ1dwTC0zcHBTYjROV2I5S25MZzhWRjVXcFEzQnZUdWJNX0pvUHc3NWxUajVzZUJvTTl0QmZVODdaa1BFOVFzcGtLUWs4RElydGM4X2hEaGhxRTE1ZVFuUEhfeGxhWHRza0ZYcHRkYzBpMTM0djdheVphcFBnMmdMdHphX3djU0g2X3h0V0wwdWVmeGNrQlg1Qlppb0hvUmp5N1pXOElFOHJFUEtRbFVrTGd1aUE?oc=5",
+    "score": 3.16
+   },
+   {
+    "id": "JPN-8",
+    "title": "FOCUS: BOJ's expected Dec. rate hike increasingly aimed at defending yen",
+    "publisher": "Japan Wire by Kyodo News",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfWVg4SGlhWmt1ZjlXUmV4d1ZKWWc4eW1zOU1BM0laOFRuTFJ3c1dDbEJJMXRRUkM0LVYydWF3MXROdFhyWDJ1eEswSHZzbnhDbzhvblQ0Z3d2Zw?oc=5",
+    "score": 3.11
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 0.7%",
+   "Real GDP growth 2027 (IMF WEO forecast): 0.7%",
+   "Inflation 2026 (IMF WEO forecast): 2.0%",
+   "Inflation 2027 (IMF WEO forecast): 2.6%",
+   "Govt debt 2026 (IMF WEO forecast): 199.4% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 196.4% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -1.4% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -2.1% of GDP",
+   "Current account 2026 (IMF WEO forecast): 4.6% of GDP",
+   "Current account 2027 (IMF WEO forecast): 4.3% of GDP",
+   "Policy rate (BIS, 2026-11): 1.25%",
+   "JPY per USD (open.er-api.com, Mon, 07 Dec 2026): 160.7",
+   "10-year government bond yield (OECD, monthly average, 2026-11): 2.64%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 2.3%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 2.9%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 2.2%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "exchange-rates",
+   "financial-markets"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "CHN",
+  "country": "China",
+  "group": "global",
+  "headline": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves (BullionVault).",
+    "sources": [
+     "CHN-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "China's central bank adds to gold reserves for 25th consecutive month (The Standard (HK)).",
+    "sources": [
+     "CHN-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "China's central bank extends gold buying streak to 25 months, maintaining reserve diversification amid global uncertainties: expert (Global Times).",
+    "sources": [
+     "CHN-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report (www.christophe-barraud.com).",
+    "sources": [
+     "CHN-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "CHN-1",
+    "title": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves",
+    "publisher": "BullionVault",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWxlMnBkYTJrODlnR0ZBOFZXd3BCMEJjUmdwakkxRGZlVzZkcmFGRlV3WmNmRFliZmp6bEYySDdRcjQ0bG5tNFFXci1kNDhZTlBjUzNQbWJGLTlWbXg1dWt5aVZhVGRHZ3BOQjRRd2xqelpxRF9TcS1qTTRNMTJXSDZhcThJZjVJWEdHUWg3N2g4QQ?oc=5",
+    "score": 5.43
+   },
+   {
+    "id": "CHN-2",
+    "title": "China's central bank adds to gold reserves for 25th consecutive month",
+    "publisher": "The Standard (HK)",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUTRtLXc2cWtyeThhNlpwSE40QnhfeER2a0xteTg3SG5ocWRWVXpPUXA3ajg3NXlFS216b2JLajFPVFJWb1RUX0JiNDZoOURNeUJCSHNvRDlDVXFnMWwzN0V1REtEQXdQV2dLVTZRbzJCUW5FT0lxOFB2OTFhVjEzc3d5YWlGTGQ4bHlvdU9ES09DejRPX2paVlhFa1BsZWwzb3BLRXZBZk00S3U5TjVxaGM0ZFVURTdwVkVNY0hvdw?oc=5",
+    "score": 5.27
+   },
+   {
+    "id": "CHN-3",
+    "title": "China's central bank extends gold buying streak to 25 months, maintaining reserve diversification amid global uncertainties: expert",
+    "publisher": "Global Times",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mSUdHOUN6MkdWX1FOZnVDTzY1MmVUaVJfcEh4TTFRWExmX0NNWEo3c0x2dnUtWlhVNi1yV05OMEhwZmcyYS1DSDEtVWxQY0Y1dTNiVHNPN240UTRWRU03aFR3?oc=5",
+    "score": 3.32
+   },
+   {
+    "id": "CHN-4",
+    "title": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
+    "publisher": "www.christophe-barraud.com",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPaFloQlZBZlh6VGpENm1lN081U1lUZlVZT2VWVlVIZmtjZDFXZ3Y2NlZ0cXVhWmM2cDRUYlpwdEtmUm1TZ0dlNXhZc1Nmel8tNUlNekJVcUVndURFRnlWVHRwbHk0SG9qQ3FhUzlHRGptQ1U4YU1tNC1JUW9NWWNEajhCeGRaZW1mazhXcE5NdDFscFJmNy1QZmw3RjFZdlF3UXlfdUhDdklydWdPcmtsOUUweVIxcVd1SVgzSlJ3eWpUcEtxRENKX2dnQko5TmlMd2tNS1dTcEN1a01jLTFtTmhXcEtPM2tnMXpwQzNRQWEzb2NEc0pNWU9qcXluRXhQSmNfYUhLa2t2a1p4V2Jj?oc=5",
+    "score": 3.12
+   },
+   {
+    "id": "CHN-5",
+    "title": "China\u2019s Foreign Reserves Down US$21 Billion To US$3.38 Trillion In November",
+    "publisher": "BusinessToday Malaysia",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjNUenpuUExFT3F3NDQwQUxEaDg3R3VjSnFvcmQwOWR0MzdtU295OEJZclFvM0RtS1ducHVMMjJsUi1wNW5KclRhQzgxWjZYa3IyWFlVdDdSRzR6REo5bDBvSWVJQVQ2WE01Yk5WMjdZYnlqaUt1ZGphR0h0NDFLc1JGbnJlckhsemQ5eXlJOGt3VU1lT2dxWFJYQ21MVUVVei1LNUMyWk9DRjNvY2dENEpnZmQ0WWlt?oc=5",
+    "score": 2.92
+   },
+   {
+    "id": "CHN-6",
+    "title": "China set to become third-largest country holder of official gold reserves",
+    "publisher": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaHppYXBjc2llVkt4aURRbkI3RXBHdkFEYkVGR25wdmhfeFB6cEtvN29RMnVMeEtsR3VNX1lFdkZtZERadVZnM3dVWHhpejdxN2tXT0M3bmhaQ2x3VjRhQmFzd3NwMm9sNVpHRUlUQ2NLd01NcWdyR2l4VEc4MEo1LTFrYzdXVHhyQ0FPdE1hS2dtY0pYVmd1dUp0RnZDUEY5VTdhdHFDS3hScHYxZkEwZ1Rzc1U0WlV3?oc=5",
+    "score": 2.89
+   },
+   {
+    "id": "CHN-7",
+    "title": "Yuan bonds edge ahead of euro market to become second largest in world",
+    "publisher": "South China Morning Post",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObERXZDA2UGlUYWpBeldHVWdhWkhWT2JVd0JnVzRlaEY1bXFwWkk3TnRLU0FrM0prM3M3Q1RVQklJdjJBQjNNZUljakhUVDllVGEwbENabkM2Z1B5XzJQdU5pUEx6aUNsYUtyUFZrNE0tcXVqdTMwNlZod1JkNHFEY2gtWWFOenhRWGhFZWdoQm5kcFVMUHhKc1JWb1JyLXY5X2FGbnZsdTFoNER5TjhRVVB4UnN0bUdqY1JJVzdsYmTSAcABQVVfeXFMTmxEV2QwNlBpVGFqQXpXR1VnYVpIVk9iVXdCZ1c0ZWhGNW1xcFpJN050S1NBazNKazNzN0NUVUJJSXYyQUIzTWVJY2pIVFQ5ZVRhMGxDWm5DNmdQeV8yUHVOaVBMemlDbGFLclBWazRNLXF1anUzMDZWaHdSZDRxRGNoLVlhTnp4UVhoRWVnaEJuZHBVTFB4SnNSVm9Sci12OV9hRm52bHUxaDREeU44UVVQeFJzdG1HamNSSVc3bGJk?oc=5",
+    "score": 2.86
+   },
+   {
+    "id": "CHN-8",
+    "title": "China's FX Reserves Fall $21 Billion to $3.38 Trillion in November; PBOC Gold Holdings Rise for 25th Straight Month",
+    "publisher": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUUUF0YUszQjlFZjVCcVJpQThlbl9LOEx2ZVdEQWh5alZoM2tvVHgzQ2F1RnVCSjBkc1JxU1Y1eUxTTmp1QV9oOTRxTnNyODZQVkpETDRaXzZUcGVlNndWRXM2YjFvcTNnSXlnTG1hUWFoU3M2YUE?oc=5",
+    "score": 2.83
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 4.5%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.0%",
+   "Inflation 2026 (IMF WEO forecast): 1.0%",
+   "Inflation 2027 (IMF WEO forecast): 1.4%",
+   "Govt debt 2026 (IMF WEO forecast): 104.4% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 109.1% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -8.0% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -8.4% of GDP",
+   "Current account 2026 (IMF WEO forecast): 4.0% of GDP",
+   "Current account 2027 (IMF WEO forecast): 3.9% of GDP",
+   "Policy rate (BIS, 2026-11): 3.00%",
+   "CNY per USD (open.er-api.com, Mon, 07 Dec 2026): 6.674",
+   "10-year government bond yield (OECD, monthly average, 2026-10): 1.65%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 0.7%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): -2.9%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "inflation",
+   "commodities"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "POL",
+  "country": "Poland",
+  "group": "ceemea",
+  "headline": "10-year government bond yield fell 14bp to 6.18% since the last brief (OECD, monthly average).",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "10-year government bond yield fell 14bp to 6.18% since the last brief (OECD, monthly average).",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg (EUobserver).",
+    "sources": [
+     "POL-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Philippines GDP forecast cut to 2.5% by World Bank (CEO Magazyn).",
+    "sources": [
+     "POL-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Poland GDP Growth 3.6% in Q3 2026 as Employment Falls (CEO Magazyn).",
+    "sources": [
+     "POL-3"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [
+   "10-year government bond yield fell 14bp to 6.18% since the last brief (OECD, monthly average)."
+  ],
+  "articles": [
+   {
+    "id": "POL-1",
+    "title": "This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg",
+    "publisher": "EUobserver",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjh0Zk9pZUtoTENuOHFaOXJkWkQ5cl9YYXNSck53UklCWFU2VlVEeUt2TUk0V2FkWGZVVVBFZFVQamgxRUJQaTNoYlBoaTFjX2xZT3ZOOHdLY2FIcFNEMnRZQmxPZG1rdkQtTzBjNTM1SGRZclJoSVNrS3F0X1N6UVNBblJ0ZmMwN1VieF9tbEhEVFZVMDVUcU0tVzF0bTRpN2g0U2ZybVFCM1lWUGk4QVJ4X0FBNEZVdjFZR0VDLTdrODBqR3JobUtfVzJwbVFnLXBpcXhnOWJCVXc3MnFn?oc=5",
+    "score": 5.17
+   },
+   {
+    "id": "POL-2",
+    "title": "Philippines GDP forecast cut to 2.5% by World Bank",
+    "publisher": "CEO Magazyn",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pMjkxcnJicVR2aGhUZ0kzOUU5eGx6V1RJWGZNWGNKVG93MW1NMTJyNFBOcnU3bmhNaE1MZVpZZlhPaHBfbXNlZ2pBT3BMbGprNHI1SHJiazZiakhvYUtoVkI3Mk5scjBRbG5jQW9YN0w5NnVFbFNqUTlqakRvZw?oc=5",
+    "score": 4.34
+   },
+   {
+    "id": "POL-3",
+    "title": "Poland GDP Growth 3.6% in Q3 2026 as Employment Falls",
+    "publisher": "CEO Magazyn",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qSnBnT0NzYXlpaVMySU9wUXBHQWxUVnVZSzczNEZyMDM3MDVzcDlmc0dnSHlIandhcjVWS1dTdmczU3Zhb21wOTFRRmtaSUV2Ulp6UkQzYWF2aXJXcHZwR1pCcFRULVRKSnJrWVY2RQ?oc=5",
+    "score": 3.87
+   },
+   {
+    "id": "POL-4",
+    "title": "Czech inflation stagnates at 2.4% m/m in November, according to flash estimate",
+    "publisher": "IntelliNews",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzlUWXVORVdfLTdEdWszY3hCMThjNHFaX1RzVXRTRW43S0dSTXpVaGs5ZmppbmstVV9OczZUUlZoQjBxcHRlVkt3Z1VEQ2g3SWMwY1JjMEx1T01GSzU5Yk1SZUZ1eDRvVFZ3SkhSUTlvT2hjVXJINS11dVlZZ3NDdkR2dFFrN1RBQjBNdXhvbUxHSGMweS1CNy1NbEpvNDBwX3FvRUpEZTdLVEtsQnB2dzBB?oc=5",
+    "score": 2.83
+   },
+   {
+    "id": "POL-5",
+    "title": "Norway averts government crisis with last-minute 2027 budget deal: Report",
+    "publisher": "Anadolu Ajans\u0131",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFhfZks1Z3J0Tk1aLUxPcUJHd2FoWGNtTkN4VlJMRFVuVnl4SXRsYTNqQ2hNcjJMb0dxTnFOc1c5S002Vk1NMzBKb295aW5IdDhMMG0zTEVFcGV6cnI3TV9PUXA4bFdQRlFaTlA5N2lUQjZ5ZzBNUzNhWXhnanp3SnA0bjd1enNLM0RFV083N3ZRUXlwMGtyazBMQjc5alFxVVpHVnpnTVlOT25jdlNGVVh3?oc=5",
+    "score": 2.81
+   },
+   {
+    "id": "POL-6",
+    "title": "Poland\u2013China trade deficit in focus as Tusk visits Beijing",
+    "publisher": "CEO Magazyn",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TeFFEZTQwZ1MwSEM1ZktGdGNXTzFhcEdkUC1fT3FUSmthcEY0WUJ6S3I5a3NrM2E3RDNYN0x1VHQ1VDJnbFFOT2V2YllYbjJLT1MxNTNSanp4Z1RmQmdzRUpZTXd1ckoyMnMyRHE2NHZObEU?oc=5",
+    "score": 2.81
+   },
+   {
+    "id": "POL-7",
+    "title": "Softer inflation eases monetary tightening pressure",
+    "publisher": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSW5sc0dUWHYwMTB0b1YwN3Y5alBlcFJUUkV6RmM2SFpzS3BheTRxUjN1MmRHSXlXVVg1MkFTcDgtRjI3dWVWLWtNUUFWRktQeVRYMlZ1SklsRXNicF9ocUIwN2ZBRzl0bkZYZWVoQmpEOXM0NUN0MnI4LVloaFZOdTlqdmFxUVQwVlNydTY5dEpWTVRKSC1aNFhXSkZhNU0?oc=5",
+    "score": 2.71
+   },
+   {
+    "id": "POL-8",
+    "title": "Morning briefing: budget short by 5 votes, attack on hairdresser bookings, up to 25 cm of snow",
+    "publisher": "Moja Norwegia",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWV4OTc1UkJQcEZaR09vSEFsVFhJbXEwazQzRkx2dUU4OHp1ZGNIOUZXMVJxOFBJQjdGV2hWOVVRTkJkbDJiTFE2OXpUa1h4SzBIUHdxVTZta0VhTVZsaThwWjZMTTh0aEo2NzVBWC1YVGdfSzRYR296NHlTZFczQUJmZm8wdXhTTXQ1V0NsQVJ1RXJiUnBURmxFNUZmSC0zQnN0NzNCb2JocExGckUxTjBIalMtV1Z5SFdpM2gybEtlNHZodl9UeVd0UTZRQQ?oc=5",
+    "score": 2.7
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 3.4%",
+   "Real GDP growth 2027 (IMF WEO forecast): 2.5%",
+   "Inflation 2026 (IMF WEO forecast): 3.2%",
+   "Inflation 2027 (IMF WEO forecast): 2.8%",
+   "Govt debt 2026 (IMF WEO forecast): 66.6% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 70.7% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -7.2% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -7.0% of GDP",
+   "Current account 2026 (IMF WEO forecast): -1.9% of GDP",
+   "Current account 2027 (IMF WEO forecast): -1.5% of GDP",
+   "Policy rate (BIS, 2026-11): 3.75%",
+   "PLN per USD (open.er-api.com, Mon, 07 Dec 2026): 4.114",
+   "10-year government bond yield (OECD, monthly average, 2026-11): 6.18%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 3.5%",
+   "Consumer prices, food, year-on-year (OECD, 2025-12): 2.4%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2025-12): 2.7%"
+  ],
+  "tags": [
+   "growth",
+   "financial-markets",
+   "monetary-policy"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "HUN",
+  "country": "Hungary",
+  "group": "ceemea",
+  "headline": "10-year government bond yield fell 13bp to 5.44% since the last brief (OECD, monthly average).",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "10-year government bond yield fell 13bp to 5.44% since the last brief (OECD, monthly average).",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Fitch Revises Hungary\u2019s Credit Outlook to Stable, Affirms BBB Rating (Budapest Business Journal).",
+    "sources": [
+     "HUN-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "OTP Bank stock: Scope puts ratings on review for upgrade (AD HOC NEWS).",
+    "sources": [
+     "HUN-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Hungary\u2019s Budget Deficit Reaches HUF 6.14 tln at End-November (Budapest Business Journal).",
+    "sources": [
+     "HUN-3"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [
+   "10-year government bond yield fell 13bp to 5.44% since the last brief (OECD, monthly average)."
+  ],
+  "articles": [
+   {
+    "id": "HUN-1",
+    "title": "Fitch Revises Hungary\u2019s Credit Outlook to Stable, Affirms BBB Rating",
+    "publisher": "Budapest Business Journal",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0gwWVJSZXZWNXFGYzg4VnI2QTlsOURQaXpBTWNsMVQ0Zkh6ZFhmUWgwTm94dUNndWF4STYwUm15TU5CZlVpbVRsVTNDclhyNGZaRi01SGNDNDdQa2V2cnA3TjJ2N2Y0ZUJKLWNpVllNZy0ySmZkNXQ3czRfS1BrWi1vNlZJVkdXd0N0eUw1eW1hSjFiZmtRRnB1eW5IYlNGRlA2MEIwM2xnZw?oc=5",
+    "score": 7.29
+   },
+   {
+    "id": "HUN-2",
+    "title": "OTP Bank stock: Scope puts ratings on review for upgrade",
+    "publisher": "AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzNFc0xzZWZFT0xLWEVUWEU3MVlWbWtwVXNScl9IRnJ0UTB1REdkN1pEekQwRjB2NE5JUDl5N0JXa2dyQjVJMjVfZ3N1MVZBOF9MZ25iSDNLTFQzcUZ6QjhvUEdRcUViV1N5V1RhUkNtVHp3enlONHAyNTdSczZ1Yi0zZzQ5UTViNWduaVV3TDdWeGNXMm9QWFMyMTFtV2xjdEVvVExoMWNzemxWS1V3N3VYOWFuWWhIQXc?oc=5",
+    "score": 4.83
+   },
+   {
+    "id": "HUN-3",
+    "title": "Hungary\u2019s Budget Deficit Reaches HUF 6.14 tln at End-November",
+    "publisher": "Budapest Business Journal",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2dhWmlKdUlQN3UyT0lEY19MbWZvWmNSZ09pSUttT0otQ0hremptWVhWc3c5VXZRYTRjU3ZjTXFfOXdCeXBlcHNZLW1keFFVemdkbFhxek54ZWtNMnNZdU1vNXNMdTJYclJVSVJyNGQzaERkb28wVk41RVE4a2JzN2JicGY0czVCU3FfUFFXUGx5cjdVM2JpdDJXYkFiQ2ZNblllMkVB?oc=5",
+    "score": 4.58
+   },
+   {
+    "id": "HUN-4",
+    "title": "Morningstar DBRS Affirms Hungary\u2019s BBB Rating With Stable Outlook",
+    "publisher": "Budapest Business Journal",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZG5LNkVhd2s1Z3VGbkg5WjNNMVNSaEp0eFBLTGl6OVBoTkNCTUw4QXQzYW5BZ3I0ZnFwSnp2Q0tiSWxRV0pmeFhhRlBWWVFjbk4zaUY4TTRvaUdpbjh1VExkenJwOWtpLXg4cFZkS1pXYkZaZ1FBVGo1elEyRi1NYjhhc2dyRUtjR0U4N1FwZm5uQ1ZaSXZweFVlVHhLLTBaSUdzVGIxUQ?oc=5",
+    "score": 4.25
+   },
+   {
+    "id": "HUN-5",
+    "title": "OECD Forecasts Hungary GDP Growth of 2.1% in 2027",
+    "publisher": "Budapest Business Journal",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1p5NUgtOWRPZjUyTFpQMVU1UnluLUVrMDFQeFNFeUNneThXOGY0OWRDbmFXSjdpLTFNRTN0MmN6blFqRjBhMjQ5UTlVMXRoRU40S1FsV1I3MGRXQ2hTamo0b3FsMVBPdl9GQzhFTTNUTWJQQlFLNVdlOHRDeG9CLXFEUEcxampUd2ZNLUpicEFsNTVYTFZZ?oc=5",
+    "score": 3.92
+   },
+   {
+    "id": "HUN-6",
+    "title": "The Hungarian growth outlook has just become brighter",
+    "publisher": "ing think",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGZQTGdGWHJpM1hKNHpqVk5IZlg0bjNEZ0VPLWc3Y0t5X3JlM3lJbk5wNDdsaWhwZzM0TldiQjRwTDNMQS1heTlLMXFYSGtwaXdMT2V5SS1kM3FzbU4tYkdvZ0RkcWV3d1I0WEJNalM5OXdPMGVnTlJzSXlhWlpGaXFqZU5hUGNVVVY3LV93?oc=5",
+    "score": 2.95
+   },
+   {
+    "id": "HUN-7",
+    "title": "Hungary Inflation Seen Rising to 2.1% Dec. 8",
+    "publisher": "Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRVZWWjA1SXFtM1FQQk5kdEU2WlZBYVdpWWRhaWtLM2NvRVFGUjBhMDF4SFpUaDJvaHpXOFRlUFA4WDRCVzRad2huWjBFaVRDa2k0X3psbVFRNkdNaXZwLWc1d2g3Q3Z0Xy1FUEg0dENjZ1JrcFZ6cW56OWRORTZfMy1Rd2pydw?oc=5",
+    "score": 2.76
+   },
+   {
+    "id": "HUN-8",
+    "title": "CEE: Consumption remains central to growth",
+    "publisher": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWVdiSGZEMHlENUl2TVVFWVZsUTJxNkhLa2dJQkY2T2lONVJObmFRRVZDTHczMEg4R1NWWDRCZzdsUUVSVThSdl9kN3V6R1FSRkdCRWNmV05XdXRoM1FIdklxUVNhXzdTOHNYY3lrV1dQVVB1a1FpYmgwMFFrSENtb2VSMmpVVEozTVljOHQ2a0Y4QQ?oc=5",
+    "score": 1.74
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 1.9%",
+   "Real GDP growth 2027 (IMF WEO forecast): 2.1%",
+   "Inflation 2026 (IMF WEO forecast): 1.9%",
+   "Inflation 2027 (IMF WEO forecast): 2.8%",
+   "Govt debt 2026 (IMF WEO forecast): 78.7% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 81.4% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -7.3% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -6.2% of GDP",
+   "Current account 2026 (IMF WEO forecast): -0.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): 0.3% of GDP",
+   "Policy rate (BIS, 2026-10): 5.50%",
+   "HUF per USD (open.er-api.com, Mon, 07 Dec 2026): 341.5",
+   "10-year government bond yield (OECD, monthly average, 2026-11): 5.44%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 2.0%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): -4.2%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 3.4%"
+  ],
+  "tags": [
+   "financial-markets",
+   "fiscal-policy",
+   "monetary-policy"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "ROU",
+  "country": "Romania",
+  "group": "ceemea",
+  "headline": "Union Bank of India gets BBB- rating for USD2 billion MTN programme",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "Union Bank of India gets BBB- rating for USD2 billion MTN programme (Traders Union).",
+    "sources": [
+     "ROU-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Romania\u2019s GDP surprise confirmed as growth forecasts edge higher (ing think).",
+    "sources": [
+     "ROU-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Romania\u2019s proposed property tax increases expose government\u2019s 2027 budget dilemma (Romania Insider).",
+    "sources": [
+     "ROU-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "OMV stock: JPMorgan upgrades rating to Overweight (AD HOC NEWS).",
+    "sources": [
+     "ROU-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "ROU-1",
+    "title": "Union Bank of India gets BBB- rating for USD2 billion MTN programme",
+    "publisher": "Traders Union",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb01HeTFLMFRsbTZsYjVfbV9iNnl3M2M0QkZrWXVBQ2NyNFZZWlowM2FLbk1rQlpMc3hoQlNHM2FfMzZVcDJvS2pNMkFQWll6dnZ3UHZkM0UxN2JwUkc4aUNSNllqYzlOSkxKdmVZRTdDblN2V2VLdlItU0NIU1VmeGVDaXF4dENndHZDTEduOTF6S21MYkVR?oc=5",
+    "score": 4.65
+   },
+   {
+    "id": "ROU-2",
+    "title": "Romania\u2019s GDP surprise confirmed as growth forecasts edge higher",
+    "publisher": "ing think",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOVJ2MVdXNE12b3BqeG92cFBqMFBnZUNnV2ZGbklRUC1IejROeS1kUXFwMjVKOHNrNjBDZHJvVmlad1ppTTVTb056OS01YlFFVmhWZkdHODVBNkdtY0dfQ2hJQVNvdDVHUWVCMXNYNFJnbzJvcXlXcEk4NGRlclI5Q1hnSTRZeHBzcEpxS3dvOXNvXzN2Ynd0cw?oc=5",
+    "score": 3.87
+   },
+   {
+    "id": "ROU-3",
+    "title": "Romania\u2019s proposed property tax increases expose government\u2019s 2027 budget dilemma",
+    "publisher": "Romania Insider",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlN6dklHYVl3Q2dhTV9zRDI4SVBMM083Skl1MF82MWFOV0drOGpfV2JhVzcwcGwyU0lId2F0TVY2emxMY0JqUU9NMkN6TmxWTGx6SVpsaTFoN0Y5TXRQQi10UnVDM2VFWEN3MkpfTVFCZDRkU2Y4Q2F4aVRVaFFFV2RROS1FUVZyM3hFTGVtQlRiMkUxcExfbUJ2X0Jxa21aZ0pPSy1uN24?oc=5",
+    "score": 3.68
+   },
+   {
+    "id": "ROU-4",
+    "title": "OMV stock: JPMorgan upgrades rating to Overweight",
+    "publisher": "AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTZROGV6N2dXb2tHTGpxM09xYnpaaWtjZ0F0bkhKVU9iUjVRY0Vrdlp6cnpsNUwxbGNBaXI0NlRISnViZjZSY3A2cWxmZmQ4VW8tRldIem1kVzEyQTBwWmh4YWpBbzdZeC02VmpHY2RoRmo2aUZYYlU4R0lQdTFYZEwyOFdFTmpucG1rZjktYVJtRmx2eDdPc0NTelB1N0ttdDBCaVhmblhPVEJzdDZveg?oc=5",
+    "score": 3.49
+   },
+   {
+    "id": "ROU-5",
+    "title": "The Ministry of Finance is launching Tezaur government bonds with interest rates of up to 7.5%, available from December 7 to January 8",
+    "publisher": "Informat.ro",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMHRDMk5qSV9MUlFLV3JtM2tFRWd3YnBsY3l6dG9QeTc0SFVYdWpqZ3VDdFhCN24wckxncHpmeWZVbXpEUlpySzd4V3k0RW1hLWNQRThGYmF6Sjl0MnhVa3Rhang4Qk9EV0s4azlHRWdBZEU4ZV81NkZJbWh1ak9HbmpxcWlyMXNvdWlKaWJCQVN3UUJSa1JjSTB3YWhFSlJrMjYtSzQ3RTE5V1FBM0RQd3Y2RQ?oc=5",
+    "score": 2.88
+   },
+   {
+    "id": "ROU-6",
+    "title": "Romania sells 447.5 mln lei of October 2036 bonds and 577.0 mln lei of October 2029 bonds",
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZ1V5VGMweDhOdWZqWVl0UllaYXp0Z3VzZThwVEhSWWF1YzBHX0IydWxEOEY2dTBHSVNKQXdCY28wWk1Zakc1TTFPd3hDSFplbVVaUHhRUlp4RDd0RHpGSk5JTTJmVnEwNkt1cHFUazFCV0tuZGVQdWpCeUNtbWlDenctY2M4YWVZOE13Y1dZWGgtWmFOOS1RNzNjSndXSzh4MnhOc1pqZU5FUEhING9ieGFNZ3IweEI5VUNHZ21LcUljMHZMUHNodzJLTmZ0OG1ha29LZVN2Q01iQ09LVWE5cDl3WDNaZUJCN19UeWVySXg?oc=5",
+    "score": 2.86
+   },
+   {
+    "id": "ROU-7",
+    "title": "ING Romania projects 2.2% growth in 2027, but the outlook looks particularly iffy",
+    "publisher": "Romania Insider",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONk91ZUx5SGhsM1pFcGFtaVFBOXBVV0NKNnFUeW5XbjlXSFJrV29HaFQ2cUp3M003c1dvOXdVa2JBblAzUGVJLThZbThLSGl5M3k1aFpMYUxxRXpCNFZiNmRHMTNrU25NVG9FT3pNN0ZFcUZFeXUtN3A1bzh3N2tELVNVZFhfejNkUENZNlRhb3FVcWox?oc=5",
+    "score": 2.67
+   },
+   {
+    "id": "ROU-8",
+    "title": "AUR calls for the resignation of the Defense Minister and accuses the lack of transparency in military procurements and unresolved problems faced by military personnel",
+    "publisher": "Informat.ro",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNEJoSkFXdVRuekZQd3lLSWxNdHNOS0FJNXc1dDRXMXFMcU1xZmJkaHB4ei12VF9QN1UwWGtWTXZyRTFFTjRkRnpxMzFKZi02VnpjNzBFbnFfRUQ5MjRRZ0p1aXlQbDJkVEVfRXlpVmdwdjh2QW9xSjdFdFRrbFcwZGJBSmE1LXJKa0ZmN1ZEQ1lIY3lWSEZYRHhR?oc=5",
+    "score": 1.99
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): -0.5%",
+   "Real GDP growth 2027 (IMF WEO forecast): 2.2%",
+   "Inflation 2026 (IMF WEO forecast): 8.2%",
+   "Inflation 2027 (IMF WEO forecast): 4.1%",
+   "Govt debt 2026 (IMF WEO forecast): 62.6% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 64.9% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -6.2% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -5.8% of GDP",
+   "Current account 2026 (IMF WEO forecast): -7.0% of GDP",
+   "Current account 2027 (IMF WEO forecast): -6.7% of GDP",
+   "Policy rate (BIS, 2026-10): 6.50%",
+   "RON per USD (open.er-api.com, Mon, 07 Dec 2026): 4.947"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "growth",
+   "development"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "TUR",
+  "country": "T\u00fcrkiye",
+  "group": "ceemea",
+  "headline": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves (BullionVault).",
+    "sources": [
+     "TUR-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Sri Lanka defends Central Bank as inflation tops target (IntelliNews).",
+    "sources": [
+     "TUR-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Turkish central bank returns to FX buying after heavy November sales, bankers say (marketscreener.com).",
+    "sources": [
+     "TUR-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "US dollar hits record high as markets watch global central bank rates (IDNFinancials).",
+    "sources": [
+     "TUR-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "TUR-1",
+    "title": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves",
+    "publisher": "BullionVault",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWxlMnBkYTJrODlnR0ZBOFZXd3BCMEJjUmdwakkxRGZlVzZkcmFGRlV3WmNmRFliZmp6bEYySDdRcjQ0bG5tNFFXci1kNDhZTlBjUzNQbWJGLTlWbXg1dWt5aVZhVGRHZ3BOQjRRd2xqelpxRF9TcS1qTTRNMTJXSDZhcThJZjVJWEdHUWg3N2g4QQ?oc=5",
+    "score": 5.43
+   },
+   {
+    "id": "TUR-2",
+    "title": "Sri Lanka defends Central Bank as inflation tops target",
+    "publisher": "IntelliNews",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlN0QjRVZG1BdUtiMkRMbDdGb0N2aTdoTUZERWxXOU4zMlFUb2t3elVrN0hma2Rsd2tCOHQ3cDV1V2dNWERrQWZ5Ykt1dlVRV0I5eVhQRGc5SXpoMWQ3TjZSeFo2ZEtzVWJGcFVsdzhYTy1JV1VmSHFzYzdoWWZrX1JNeE5wTE14eEJOTA?oc=5",
+    "score": 5.13
+   },
+   {
+    "id": "TUR-3",
+    "title": "Turkish central bank returns to FX buying after heavy November sales, bankers say",
+    "publisher": "marketscreener.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOblZmaFRzRzlZVzNvNEV4MU9aQkhqcGVDb2xnblJlaEJCdkM2VWpFeUZzSnRDOVNwejBOOXYyZlFrREJnNzU2LXVmUG45bWNjV2hMM2VONGo0Z2p1YVdmUms5THJzMW5nU0pyeGNoLWYzd3JkX0ViMjNlNjhpaUExVlAtdTREMEtQejJXUi1zS1B6RTBqYlJiTlVfM2FKaGlfb2NsYk5wR1dXT1FqVURJdE5LRHB3RF9MaHRFRjRVQTJ2ZzZoM2tDdnV6cExWUQ?oc=5",
+    "score": 3.38
+   },
+   {
+    "id": "TUR-4",
+    "title": "US dollar hits record high as markets watch global central bank rates",
+    "publisher": "IDNFinancials",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbUVUNklFc2xrb1didFRkZVJHU1dTVjlzdElHU3RkQnVZblhYV2JCX1NhT2txeEhBUmJTRjhBamlDbEJ6U1NVSDkydUl0YWZkUS1mRXE4azE3bXRWMzJvY1BVbHNMY3hMbWhOSjB1S2hnR0UxVE9LSlQxUEt0Vk1Ua1p1VE5VWVhJczJoZ250bk9PZFZjYkw3eXgxV2NyMWNmU0cwNlNXX1NkcFdBQzBv?oc=5",
+    "score": 3.14
+   },
+   {
+    "id": "TUR-5",
+    "title": "Central Bank to hold rate-setting meeting this week",
+    "publisher": "H\u00fcrriyet Daily News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2dLTEJYcDRMV2d3d3JIZHU5RWJEMThzcy1SaGVvREVkbEFNczFtdFdPYXgtT3Nhb09jRWZ4cjM1ZXctZ3p0bTltWTd4dlVDQmJKeWNrSUVZTkVyc2Frb25vTGxqMUZsY1JGV1B5MFB1RmFucC1PSWE0UFZzNHp1ek9DNzlhclhFQXRxeHhLaWdyazJ1U2ZN?oc=5",
+    "score": 3.12
+   },
+   {
+    "id": "TUR-6",
+    "title": "A woman is appointed to head the Central Bank in Turkey",
+    "publisher": "Bota Sot",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd0Y3UVZiX1h5NGVqcFpWWWdrQWtzdm5qZ1V3anEtSUdUcHgzaFMxazZVVTR2emlVZFVESHRqS1g2WFBINTlmMm5yN0MzRTVkaVk3UW02NnZUZWRHODJYU2RzdzNMUklHWkhOWW5mY1k3UUtRSE04SktVaTB2SUFMWnBaQ3lCWkRyM0lhYU91RThONlhLSUlZbmNOZw?oc=5",
+    "score": 3.11
+   },
+   {
+    "id": "TUR-7",
+    "title": "Central banks increased gold reserves by 40 tonnes in October: World Gold Council data",
+    "publisher": "The Tribune",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX1c3MHZWT1dnLXVlUkJGd1NkRnkyQmdDV1MyY2hZMjdmWWN0OGE5a0Y2WUsxM1ZocHFlelNFdEhKZDJUZFZnQjdKeFcyaUZlZzE0U0Vnd1pfbXYtVnFka3psMmhaTXcxTkVEbHZqWEVmWkN3Z1gzT2tnU282bl9uNXRIMlhCUWhPREdPQlp6dVBQNG1IQkxCM192ZjJlemtqVnVlZEg0bFZtYi1USDliVnlUTzlvd0dMSW5PamZqNzRPN3BNZ3NFQ9IBzAFBVV95cUxQR2NiQjB1bVBsNmdGVy1FWlZlaS1mMlZoUXprV0RsWUlTbjRYcG1McV9PY0tDQ1c3SUlDUkNYMVhOSGt5bmtvZ3RhRHlOU25uUlpzSU1ud0cxdTBzYkZfdlpjZGVzVEZrZ0FzRzAzQmo0eTBxTDQyNW8yeTlJbTd2bERzNnctck1qTnEtQlp0XzVNc0dEcnBJc1lzSXhsclNlRHRYVEhSU1EzVjRGdFg4bE5mUG9kWF9NWWtFc1RlaXJpZkJHT294UWpqR0M?oc=5",
+    "score": 2.81
+   },
+   {
+    "id": "TUR-8",
+    "title": "CEE FX: Currencies driven by domestic inflation and rate differentials \u2013 ING",
+    "publisher": "www.tmgm.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX05NRXdjdThjMlg0QTZzakFlUnBiNDVYLUVjVy1GVVdqN3NRdThSLWVsTm14cTEzNERKeXI0Ymg0cXVZa1JmMUVlMk1mMkdaMHpnM1hpeTBkbldRVlZ2aTQ2R1pwaGJESUtxeldKN1VVaVA1d2dYOUl3amJQNzF2cHFVZzMwV01DcWhkbVlvMjZqYUhLclRGSWx0a0Q3OHpRMDZmeXZ0Wkp0RXZLMW5DRmFVU3dleVRZWG15MzVvUV9pdkxQcjdYZnQyeVpEQQ?oc=5",
+    "score": 2.78
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 2.7%",
+   "Real GDP growth 2027 (IMF WEO forecast): 3.6%",
+   "Inflation 2026 (IMF WEO forecast): 31.2%",
+   "Inflation 2027 (IMF WEO forecast): 26.5%",
+   "Govt debt 2026 (IMF WEO forecast): 22.5% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 22.6% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -3.1% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -3.9% of GDP",
+   "Current account 2026 (IMF WEO forecast): -2.9% of GDP",
+   "Current account 2027 (IMF WEO forecast): -2.4% of GDP",
+   "Policy rate (BIS, 2026-10): 36.00%",
+   "TRY per USD (open.er-api.com, Mon, 07 Dec 2026): 50.99",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 29.8%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 27.7%",
+   "Consumer prices, excluding food and energy, year-on-year (OECD, 2026-10): 28.2%"
+  ],
+  "tags": [
+   "monetary-policy",
+   "inflation",
+   "commodities"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "KAZ",
+  "country": "Kazakhstan",
+  "group": "ceemea",
+  "headline": "S&P assigns ratings excluding government support to two banks in Kazakhstan",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "S&P assigns ratings excluding government support to two banks in Kazakhstan (Trend News Agency).",
+    "sources": [
+     "KAZ-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Kazakhstan\u2019s Central Bank Plans $29.2 Million Almaty Data Center (The Times Of Central Asia).",
+    "sources": [
+     "KAZ-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Inflation, interest rates and foreign trade: how Eurasia\u2019s economies fared in November (Economist.kg).",
+    "sources": [
+     "KAZ-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Five candidates expected on Serbia's presidential election ballot as nomination deadline expires (jiji press).",
+    "sources": [
+     "KAZ-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "KAZ-1",
+    "title": "S&P assigns ratings excluding government support to two banks in Kazakhstan",
+    "publisher": "Trend News Agency",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IRlBEOXBwV0RNUi16ci1qaHgxOW1iZ3Nhc3ZnenJORmRVdkdGLXBhUVVzVmc3NUd0UWF4b0syOUNsdUN3VDhqWmQzRWVXNWljZUhJYXVBa1AtNTJhSGZv?oc=5",
+    "score": 3.72
+   },
+   {
+    "id": "KAZ-2",
+    "title": "Kazakhstan\u2019s Central Bank Plans $29.2 Million Almaty Data Center",
+    "publisher": "The Times Of Central Asia",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2gzcnJsMllqVU9nRnNialZTc0xZSnRfX1BycDkxNTBNZjFCWDd6NGNJY01YbUQxaEJnblo2SXRqVEkyWFZCSmJMMkt6UVNKeFg2YTNZQ0lxNC1kU1BtaGtlS1prRWhLd09yWEZFUUd5cE1kbHVmbmVwbkZmS2VjbkFacVVQOEd5d2F3?oc=5",
+    "score": 3.37
+   },
+   {
+    "id": "KAZ-3",
+    "title": "Inflation, interest rates and foreign trade: how Eurasia\u2019s economies fared in November",
+    "publisher": "Economist.kg",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4teU9sZ3RJX2JqaEdobXNkUDRIUmtESnQ2dkdKeWxDNlZMbXZ1MVlrRDBZYlZBYzFLN2tYejhIMWhudC0yVEw3cEhVdmxiajR3dWtMNVgyRmc0YkZiQ205QUJyZzVGM0tydzJtWUwtV0FfbC1HN21z?oc=5",
+    "score": 2.85
+   },
+   {
+    "id": "KAZ-4",
+    "title": "Five candidates expected on Serbia's presidential election ballot as nomination deadline expires",
+    "publisher": "jiji press",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Md2xPWVhoNXNjMEtXaWEwSFdSODByeHFHck5kLTdJeU1lM2JpN2VVVmh0emJCU1NCUTBfZm5wZHp0ZjRDV1dBNmZEb1c3NkVUeGxFb0h3QjRycVpvaXU0aDY2X1dSQndsUDJLT1hjNkNtVVdmRmkyd19UYVYyZw?oc=5",
+    "score": 2.82
+   },
+   {
+    "id": "KAZ-5",
+    "title": "Central banks increased gold reserves by 40 tonnes in October: World Gold Council data",
+    "publisher": "The Tribune",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbG5DWndOZTYzVFB1OFBfZUdMN1dBVDZ0d2R6Z3UyRHNIZjgwTkVuaDFaRTNrbGlzTDY5bURtWHY0SkIxcXdIN3JnWmZ4RFdNUzVFMzJ0RjdIdlhXNGtZRGZia2M5Ykpwb2RlZWQ4X210LUJzeTdyUzNnalFwQlZaOC1yOVlnV0YzeklnUkJjR1dLYXprRUdteVh2aUpuMHBHQl9CV2hIYVVIQUlyU2hseHdUb1E2aUN4WmRZMGNtTFUteVh4c3JCNHExSjN2VjNFNmtSYTk4M2N0Q19ROTV5b1pSa3ItYi010gHoAUFVX3lxTE9sbkNad05lNjNUUHU4UF9lR0w3V0FUNnR3ZHpndTJEc0hmODBORW5oMVpFM2tsaXNMNjltRG1YdjRKQjFxd0g3cmdaZnhEV01TNUUzMnRGN0h2WFc0a1lEZmJrYzliSnBvZGVlZDhfbXQtQnN5N3JTM2dqUXBCVlo4LXI5WWdXRjN6SWdSQmNHV0themtFR215WHZpSm4wcEdCX0JXaEhhVUhBSXJTaGx4d1RvUTZpQ3haZFkwY21MVS15WHhzckI0cTFKM3ZWM0U2a1JhOTgzY3RDX1E5NXlvWlJrci1iLTU?oc=5",
+    "score": 2.81
+   },
+   {
+    "id": "KAZ-6",
+    "title": "Central Banks Add 40 Tonnes Of Gold To Reserves In October",
+    "publisher": "BW Businessworld",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQREkycWpUM3c3ZGU0S2VlYjNvWWt0YXN1bUlOd2wzWDBIbFZrYlJoVFI4UDF1V3VKZGJWQnV3d0REVU5SdXA4cXl3MXVKekVwVGdHMThBR0poLW9BcDliaDI3Nk81eTR0cDZJMlhkei1mdW5nWFlzc3lzUWZMLVA4Q21yLWhCdklhSl9oOHd3MTE4RUQtQVdHQ0wtQnRhUUxsc0llOQ?oc=5",
+    "score": 2.54
+   },
+   {
+    "id": "KAZ-7",
+    "title": "Remittances from T\u00fcrkiye to Kazakhstan drop 7.8% in October",
+    "publisher": "Trend News Agency",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55NC1DcjlCREVpX3JzMkdZV2J0NFI3TGkwSnFyR1VJdFdET1J4TGVRcnZWVjJjRjVSOHBKN3hPTmdiTVFna1VDYUdWZ01DX2RvbU00R0RjNlkxR2pCVlBj?oc=5",
+    "score": 2.28
+   },
+   {
+    "id": "KAZ-8",
+    "title": "Iran releases currency exchange rates for December 7",
+    "publisher": "Trend News Agency",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YNUpBZ0FlZ2lYaXNJcE5IbjJXTVJkWFlJd2dlYUNVcGNZUm4xSXBPWlBOekozM3REMWM4S21aRjhsd2pKemtOZTFmTUU5Z2M?oc=5",
+    "score": 2.2
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 4.4%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.9%",
+   "Inflation 2026 (IMF WEO forecast): 10.3%",
+   "Inflation 2027 (IMF WEO forecast): 8.2%",
+   "Govt debt 2026 (IMF WEO forecast): 23.8% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 25.1% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -1.0% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -2.3% of GDP",
+   "Current account 2026 (IMF WEO forecast): 0.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): -0.7% of GDP",
+   "Policy rate: not published by BIS for this country",
+   "KZT per USD (open.er-api.com, Mon, 07 Dec 2026): 457.9"
+  ],
+  "tags": [
+   "monetary-policy",
+   "financial-markets",
+   "inflation"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "EGY",
+  "country": "Egypt",
+  "group": "ceemea",
+  "headline": "Minister of Finance concludes his participation in the annual meetings of the IMF and the World Bank in Washington",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "Minister of Finance concludes his participation in the annual meetings of the IMF and the World Bank in Washington (mof.gov.eg).",
+    "sources": [
+     "EGY-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Finance Minister's Announcements in \"Inclusive Growth and Job Creation Conference\" in Egypt (mof.gov.eg).",
+    "sources": [
+     "EGY-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Wise Launches Its Multi-Currency Account in the UAE After Central Bank Approval (\u0623\u0631\u0627\u062c\u064a\u0643 - Arageek).",
+    "sources": [
+     "EGY-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Finance Minister Mr. Amr Al-Garhy announces: GFMIS project is successfully kicked off (mof.gov.eg).",
+    "sources": [
+     "EGY-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "EGY-1",
+    "title": "Minister of Finance concludes his participation in the annual meetings of the IMF and the World Bank in Washington",
+    "publisher": "mof.gov.eg",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTFo5azd5ZTdDTzlDb1dZRnQzY201VVpidi14bnRKMFBQV0d0c2hJZVl4VWZHMzUxQzB0TEZ2c3llancxcExJWTBHZWpEU3Y1d2RLNnd1aV83bEI5M25tcWVZYm5HSTRTYUhfQURJTUZpZGs0UHpsUVUxajlkcllCeWsyYVdLQ3AzYm9ILU5jdzN4LUVQalFLRWFhcjk0U0xvN1dWVG50bEhDSWRBY0RnQ2I4eVF1al8tQlFIZVhqS3RsVTMyb1QzUU1yUjVqandOZGpkNmxYa05rTUZ6bTFERldOTmpuaVpjRUhLdkZ3?oc=5",
+    "score": 6.05
+   },
+   {
+    "id": "EGY-2",
+    "title": "Finance Minister's Announcements in \"Inclusive Growth and Job Creation Conference\" in Egypt",
+    "publisher": "mof.gov.eg",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0kwbG05VHY1TzVGV0JDckdJOWxxaUh3MGtLUFVyWGF0THZPYVZ1bmhlRmJTSHUwQTI1THJ5SW1MSUlsdHZjOGZNRW9fcmMtQnJQeUo0R0JiUXptMFBSd1FxVGM0RkdwckZuNWIySDRVLVBtOEl6Z2ctMF8xbEt1WmRrX3NpM3ZNaXg0QkU0czFOaFRzdE9aUjE2SXFKUmU1Wi1YSU1ob05EQ0t1OThMV3hJLXAyUVdSOTdSdlg0a3BfS2diWkhJeUpoOW8?oc=5",
+    "score": 5.23
+   },
+   {
+    "id": "EGY-3",
+    "title": "Wise Launches Its Multi-Currency Account in the UAE After Central Bank Approval",
+    "publisher": "\u0623\u0631\u0627\u062c\u064a\u0643 - Arageek",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaU5DNHdsM1NhckNFdTdFUVdFZUxodXZoa29iV2dkbE1JOEdtNTkzQ3l6SVU0Z1Q1eGkxT1h6V1F1RERNeGpsTENrSjc0eGI1N2xNVE1VZVBEbTB3OWpEYmhqcG9vRm44enkzQzhsQTZha2ZjbENyX2dIdlcwc2l4RXM2ejY4dUhqNXh2bVNwM2lrZXZtbGdJOWhrZHFiMU9SM3JFM2FYejZodw?oc=5",
+    "score": 4.89
+   },
+   {
+    "id": "EGY-4",
+    "title": "Finance Minister Mr. Amr Al-Garhy announces: GFMIS project is successfully kicked off",
+    "publisher": "mof.gov.eg",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZDdMYlFBRDNXcUo1VDNVTkVrQ3I5NUR0N09kX3lMQV93cDBLeTZoVXR6eTZGZUVRZWpqNzM2c3ZsNFgtSDhMQVdjR2I5OGw0SEVjWEhRUzdJTmpWbjJQdDdIMWEzclNSOXFqQ1RfVHRsdllqU3p6VUhUdUxlell0THRaRjF1REJCWlVTVTNpeFdRVjhZSkgyTndtRGtVb0RTNzk5VVpibXRhczVnekVJSG5UdXpNYTI2WmZPbVhLNDZ2X05P?oc=5",
+    "score": 4.25
+   },
+   {
+    "id": "EGY-5",
+    "title": "Egypt\u2019s budget improves, but debt remains the main risk",
+    "publisher": "Egyptian Gazette",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdVNuNW5qVXhwXzEwWXdiOUI5UV9oNUVUWUFiRkxMdjNQOVpvX3BOVXBrZzdoNDk4WldvbjV1eTdnRDlOYVlNZ2l0dExzcHI4S29aSF9FanktbDF4TTJwUEh6VWFQODA2ejYxVzVPQWR5b3NFNk9LNTdCX3pUY2psU09JT0JXa1hWLWh1UVBhMlFKZGg4bGJN?oc=5",
+    "score": 4.13
+   },
+   {
+    "id": "EGY-6",
+    "title": "Standard Chartered Bank: Egypt is among the largest 10 economies, the 7th internationally as to GDP in 2030, with expected growth rate of 5.5% in 2021/22",
+    "publisher": "mof.gov.eg",
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNEQ2YWE2VUFJMmVqbjdXRE1YV284NXJNbWdDUjh0MVFaVDctODFQRDdDVkQtcHVmdk1DeVdxT3RLdnk3cXc5ZkNxNmEzTDZ3cDBnMHlMdFplMGoxWTBiSG81NkpjWGxyMW1oTk45Tmp3LUJFT21JbUM5enMxaDhTSUliRXNiR01wZTNGMk42RDNmQ3JELU5QSkZuQnh1S2tiWmxFSUJZSmViR0ZnTVBINmFqVENNUDliWElRTmdRd29EUmh6Um4xa2ljMS1yaDVmMVNVZkZXOUFBZWtNNXpSUHZYeEpzUmhkZDhNMlhKZTZHX3d2cjVYRXNIVkJuVW5aMFhDd2pUbnBEM3RsSGpydWhpdWw4dFVWTWp1cQ?oc=5",
+    "score": 3.58
+   },
+   {
+    "id": "EGY-7",
+    "title": "Egypt exports rise 5.6% to $5.3 bln in September as trade deficit widens 42%: CAPMAS - Economy - Business",
+    "publisher": "Ahram Online",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tUVkzQnlFRWZCZUNmRUdYX1pHUzRQUXFxU0JyaDdMVXNOUTJVLU00V0JnNl9sWEs1bk9rSzRxcTY5QmVoNFh1bWJEa3pQbUhCRm0wVW9PTks?oc=5",
+    "score": 3.38
+   },
+   {
+    "id": "EGY-8",
+    "title": "Central Bank of Egypt ties supervisory scrutiny to institutions\u2019 cyber risk scores",
+    "publisher": "EnterpriseAM",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHo3SmpEb0NnQWtEQ0FjU0ItY0NOM3hmeXY0cXhfcGFkYUdsV1hPZkhFZUJUR3hZTEdJQzY4R25KSzhsWWxqNE1ZaHlKSGNOZGx4LU9CWTgwc1ctMTgzb1VnSHc5Q1hJSm9seWRHNlREZE0zQlRGWTdlRFNRNlI0V2VjZHE0ZTk0bWlVOUhKSFE4YXFFVnpfenJqRGxEM0J6SjFBOGt3R09YamJoa0ZORVRGdW5DUmJZY3BIQ2stQUhidw?oc=5",
+    "score": 2.97
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 5.1%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.7%",
+   "Inflation 2026 (IMF WEO forecast): 13.3%",
+   "Inflation 2027 (IMF WEO forecast): 14.8%",
+   "Govt debt 2026 (IMF WEO forecast): 84.0% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 82.9% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -11.4% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -8.9% of GDP",
+   "Current account 2026 (IMF WEO forecast): -4.4% of GDP",
+   "Current account 2027 (IMF WEO forecast): -4.9% of GDP",
+   "Policy rate: not published by BIS for this country",
+   "EGP per USD (open.er-api.com, Mon, 07 Dec 2026): 53.92"
+  ],
+  "tags": [
+   "development",
+   "monetary-policy",
+   "exchange-rates"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "SAU",
+  "country": "Saudi Arabia",
+  "group": "ceemea",
+  "headline": "Fitch revises Oman\u2019s credit outlook to positive, affirms BBB- rating",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "Fitch revises Oman\u2019s credit outlook to positive, affirms BBB- rating (Arab News).",
+    "sources": [
+     "SAU-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Saudi Arabia\u2019s 2026 Deficit Expected to Reach $65.3 Billion, 48% Above Budget (https://houseofsaud.com/).",
+    "sources": [
+     "SAU-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Saudi Arabia\u2019s 2027 Budget Sets Debt Costs At 5 Times Subsidy Spending (https://houseofsaud.com/).",
+    "sources": [
+     "SAU-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Norway Secures Budget Deal With New Arctic Oil Restrictions (bsinews.id).",
+    "sources": [
+     "SAU-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "SAU-1",
+    "title": "Fitch revises Oman\u2019s credit outlook to positive, affirms BBB- rating",
+    "publisher": "Arab News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2VpNmt4R0toNS05RlVIdVp0TVpVdVFRNGI0VUt0VVhmRERIUkJJZ0dNTTV4cHpZSXFILWlnU2p6UWhaUkM1elZCYUhSY2NJSkFqV2ZJSEd2WUhxaFlicmVPbTdHOVpvenptbHp5b29hTkVnbEZXQTRTeEY3NENlOW5zZlpESVMybUFPUmlFVkg2TWhoZGhzZG1UYkExZWpCdlpYcW1jX3VqblE?oc=5",
+    "score": 6.64
+   },
+   {
+    "id": "SAU-2",
+    "title": "Saudi Arabia\u2019s 2026 Deficit Expected to Reach $65.3 Billion, 48% Above Budget",
+    "publisher": "https://houseofsaud.com/",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Rd1JyVUZRWXVGQTBMakUtcldhU0huaTZjMXpvdlVoMFJOU2dZR1pyMnZwcEN0b2o2MHZKTE5LblY1M1lwR0g2NW5zWGhheG1vWkJ3aHpMZVpWX3VaSkJpRHNyZWJXQnAwOWhWTU1LZEFkb3RxaDJyM2V6YnlNeHc?oc=5",
+    "score": 4.64
+   },
+   {
+    "id": "SAU-3",
+    "title": "Saudi Arabia\u2019s 2027 Budget Sets Debt Costs At 5 Times Subsidy Spending",
+    "publisher": "https://houseofsaud.com/",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ibXcxeDBTWUxGa1pNb1hnejBySnV1cDBuS0VCMFNwOG5pb0dRNXFIek1UMlRfejVLdHFqSlEwaFUxbTVTUEFpbzRZUk5GRVBoMTNNUXFzVEo5WHl2R05uSEg0Z29KS2s1N21oSk9zYXVYelA5WTFIWjBkcDJsUQ?oc=5",
+    "score": 4.21
+   },
+   {
+    "id": "SAU-4",
+    "title": "Norway Secures Budget Deal With New Arctic Oil Restrictions",
+    "publisher": "bsinews.id",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxV0tJb2Y1SDBKQ0hlRGQxTW9sMm5kaHVtZHEyd0QxQ0JaS1NLSi1ReElqeHkxWkdpZlhtV0tYdG1kdDZKc0daWFRwcTl3VUJyZTlyejRNQXlzRVB0NFJNRA?oc=5",
+    "score": 3.85
+   },
+   {
+    "id": "SAU-5",
+    "title": "South East Water Is Speaking to Investors for Sterling Bond Sale",
+    "publisher": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYnM5Rkd4Vnp2OE9mNU1hZ3Exek1jUFY3RDIteTR6RDlELW54WmNmanlzQnFCcGVJM3RZb2hJNDNSVXQwWVJRdklkeUlMQjBmdWFGa1pjSnFKV1BJOUlpaFVmTndIQVJxWDJxUi14NmY2YjhtNkVBMnN6MGh4WjVfVUhFSmdQWGU4eFBsYWhrQUhjQ3c1b3RscEhXUDZYdjRtQkNRR2lrNy1IWUt4dnRRQ1FCanJZdw?oc=5",
+    "score": 2.84
+   },
+   {
+    "id": "SAU-6",
+    "title": "India's Adani Enterprises to launch public bond issue this week, targets $108 million",
+    "publisher": "marketscreener.com",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdHdGT21hU1BDTmlDNEpMSVVBSWE3N3pMSnYyeVFEWXMtSmRHVWdPQ2xWOGlJOUF0OFladHNadVRDQ3E1MExnc0NfWkVCa3E0cUFSZGNRVEtVZVhaZERzY3VEOURlMno3VEE5a0VtR2NucXZheVVHcjFmTEh1cGR4clBTcWtCczNGQXk2VEc3WXc4V0lTNHQwWUM3ZUdpRDF2c0txRzNUSFY5b0pmaFgwb2hZWTV2MmpPWnhodzRyME9oRlJ0clFaV0ZYR0d5VXV2dXc?oc=5",
+    "score": 2.84
+   },
+   {
+    "id": "SAU-7",
+    "title": "Norway Steps Back From the Brink as Greens Join Budget Deal",
+    "publisher": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdWg3VzZOV1JkTW5iUmVzT2dydGRTZzRGNktRYk5BNTlQcHBYQVhkY054RU43TGxndkVFMDRqSUltN0ZRZ1pwT0w5MU1TSFJjUm5YWndpUmc2ZTNmUkFmTUs5YURJaDE5SEtLdmN0VW1yaE9wdVpacGZObUFfTWtFX1MySmJVZFZXdEt1SzY0bTEwQ1FMOHQyVmVqTDlXeHNTUmVmVUJTdnIyOW85aV9N?oc=5",
+    "score": 2.79
+   },
+   {
+    "id": "SAU-8",
+    "title": "Araghchi heads to Baghdad and Erbil as Iraq's budget stalls and Washington leans on Baghdad over Iran ties",
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXFqZ1ZiYXNEajNiWkFKeXd2NTZpbWp6SHVKNU5adXEwWXpHR3VlSm9wWTZrb3hKbXZNSnRYNDhta2d3VXV1blZGWE5HWjdLV2s0RVczZ04yZ2tZcHZQZ0RVVmFmdlotSkFFaFZEeWhwRjgweW5ycW95WmRIeVJEVEwwYjBsbFIyUjBZVlFWbndpRk1XakgyaF82RGhZY3lMMlJxOVpDS2ttSlEydVBVRWhMQUxPN0I2Z0NFVUdoSXpUVjF6bnpxdUVfb0JNd2pGYVJmcHdn?oc=5",
+    "score": 2.75
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): -3.3%",
+   "Real GDP growth 2027 (IMF WEO forecast): 7.9%",
+   "Inflation 2026 (IMF WEO forecast): 1.9%",
+   "Inflation 2027 (IMF WEO forecast): 2.2%",
+   "Govt debt 2026 (IMF WEO forecast): 35.4% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 37.3% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -6.5% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -4.0% of GDP",
+   "Current account 2026 (IMF WEO forecast): -3.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): -1.3% of GDP",
+   "Policy rate (BIS, 2026-11): 4.50%",
+   "SAR per USD (open.er-api.com, Mon, 07 Dec 2026): 3.75",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 1.7%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 1.1%"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "financial-markets",
+   "commodities"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "NGA",
+  "country": "Nigeria",
+  "group": "ceemea",
+  "headline": "Nigeria Economy Grows 4.99 Percent in Third Quarter as Finance Minister Eyes Eurobond Return",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "Nigeria Economy Grows 4.99 Percent in Third Quarter as Finance Minister Eyes Eurobond Return (The Daily Scrum News).",
+    "sources": [
+     "NGA-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Nigeria falls short of ECOWAS inflation, deficit targets despite debt compliance (The Guardian Nigeria News).",
+    "sources": [
+     "NGA-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "GDP growth, falling inflation cannot feed Nigerians, reopen closed businesses \u2013 Atiku (Daily Post Nigeria).",
+    "sources": [
+     "NGA-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "NESG: Nigeria Spends 0.8% of GDP on Human Capital, Urges Budget Reforms (THISDAYLIVE).",
+    "sources": [
+     "NGA-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "NGA-1",
+    "title": "Nigeria Economy Grows 4.99 Percent in Third Quarter as Finance Minister Eyes Eurobond Return",
+    "publisher": "The Daily Scrum News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRUNEcDRPckIxelNQRl9kWXpLN2kxODNEOUNZZmNkZlVkVEdfZGVUeWRkdTBZT0Z0OUhZbklxWTl3emJGQ294YnlXNllIaUpMNG1OalJlVGhDYUJvYk0zbWtWX05HRXFXSHpIRmxsaFdZdVFSRHNOQTZoWlZnRHNiQldLVzVtQTJGUnc3d3lhdzJ1S0lDV09HZXkyb3RfcmQ1WG94aGk1QlhsSFBMbHE1bk5NWmFhOU1vQjl3cFQzT0RxZHQ3eUE?oc=5",
+    "score": 7.03
+   },
+   {
+    "id": "NGA-2",
+    "title": "Nigeria falls short of ECOWAS inflation, deficit targets despite debt compliance",
+    "publisher": "The Guardian Nigeria News",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcW9pd1ZwYnlSXzIwQVJwNHZmclI4aEp0RncwdWtqSzhfTDJEUE0tU2xNNVZCbnQ2Ml9NMExVVGFnNFM3ekNyMEs5NExWeDBqWjliX2JYWlhSZElJLXptMExyd2E5eUxaUFF3VW9iT2RQSmlqdjBHcXF0cVhDS29wdVRWdEhvSGx5dkhUWG5Ob243S0tPTDdDQkVhbkZBcVc2SG9HT1F1cGRTQ0kwdVpKdGZLSQ?oc=5",
+    "score": 6.65
+   },
+   {
+    "id": "NGA-3",
+    "title": "GDP growth, falling inflation cannot feed Nigerians, reopen closed businesses \u2013 Atiku",
+    "publisher": "Daily Post Nigeria",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlpKdjNwbWRULVllQXJqdjNCTDZQU2hmanpiel9STFlycEFVdHlCSmk2ZUFfa0tVQWdfd012N3pJVTBTc3RKUTJDNmZsNk96eGJLbFV6YVlKOGJhWXl2NE4yYXFxTktGZThERWNNY0RIaWRNMkRxWE4zNEJaOFFWMWEyVVRQcUhmUTNfTVZwcmp6R29WZzE4Z0tiQ0NwWGZOVnBXZEZ3UVVCQUZhcUxZWGl0Rl8?oc=5",
+    "score": 5.45
+   },
+   {
+    "id": "NGA-4",
+    "title": "NESG: Nigeria Spends 0.8% of GDP on Human Capital, Urges Budget Reforms",
+    "publisher": "THISDAYLIVE",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSDU4cDY0VlpFVURXOGF0N01yaEZid0lEeVhyVnl6RXhDanE5cDJWQ3RWSmxQU1l0OXZpQXd2ZV9XX0otTUpoR1lrbHpqeVFGSlEtc2t3cDAyM3RSaUM1SDZRWnZwdVh6cFNSWGpEeEtlRVhRZzBHWXgxSW9ETDJFcVJJTi1LXzZjOE9OVm42MFUxeVl4ZTREMEQ1N2lOa1pXaG85VUlNRDdoS2JJ?oc=5",
+    "score": 4.61
+   },
+   {
+    "id": "NGA-5",
+    "title": "Nigeria\u2019s debt burden swells as budget rollovers persist",
+    "publisher": "The Sun Nigeria",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kVExuT24wejZTV1pzVV92SVM4eHpfVGZtdmw2WGtnODN3cFMwUFlPUmljT2pheHdSYkU5ejZHN2F5Y00yNThfc0p3OVhEYnpkNFB2U0FaU3Fabjl0dTJmd1Y1eTBIWHhlSWV5RG9RbURUY19YcDlMWlBtU284WHM?oc=5",
+    "score": 4.55
+   },
+   {
+    "id": "NGA-6",
+    "title": "Benchmark Yield On Nigeria Bonds Climbs As Investors Dump Naira Asset",
+    "publisher": "MarketForces Africa",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1V5UUtQb2hWa1d6dXM5Z3FSU29RTTBzcjIyc04zYVB4RGZJVVhDZF9jQlNMOHNGd1JGb09KRVQtWXpHLWd5OHVVeTZrd2hnMnlLY0tPcHBnQ29jWXM3RzE1Vlo2NlFPM3BBNWtzUkVIRnRXSlRaOGV0UVdvZko3UmNGMUxTeGhvbjBwWW11cnNoaUw2YndnVWRUb04?oc=5",
+    "score": 4.46
+   },
+   {
+    "id": "NGA-7",
+    "title": "Nigeria's Currency in Circulation Rises to N5.65tn as Election Spending Gathers Momentum",
+    "publisher": "Brand Icon Image",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDV2V3RFbHphTWxMRUZlei0tU3FlT2tPMllCTTlPSVVCcC1Bd010XzZxYVJLTnpndTlISlk4a3dFaVQxQWZwN0VnejVyOWduV3ROaU9DMXpCR0JPR3VxZjZYLVVhcUxBTW9yTE1CR2V5LVBNWGdfMURmTlpRUzlHdnJ1Zi1TaHZUZkE?oc=5",
+    "score": 4.23
+   },
+   {
+    "id": "NGA-8",
+    "title": "Nigeria\u2019s inflation falls to six-year low as growth hits 5% \u2013 finance ministry",
+    "publisher": "Businessamlive",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSlpQcjlNaTY0RFo3aTFaX21lQVgxYlJxR200U2xsazFVcmRGZ1JMTVJfSG00MTczV3pDbmU3X2xvakg4RnFyajdCQzBxSTlxTm5RV1A1c1BQd255VllHU2JEQXAtazRyR2pyU2p2NkE4WHVKOHBwNnRXWVgzSXJnMVN4a1FXc1VyOHVBZ0JFdHkteFZ2bm56UEFzRm03VkRmNlR0cg?oc=5",
+    "score": 3.7
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 4.2%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.3%",
+   "Inflation 2026 (IMF WEO forecast): 15.6%",
+   "Inflation 2027 (IMF WEO forecast): 14.7%",
+   "Govt debt 2026 (IMF WEO forecast): 34.6% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 32.8% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -3.3% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -2.9% of GDP",
+   "Current account 2026 (IMF WEO forecast): 7.0% of GDP",
+   "Current account 2027 (IMF WEO forecast): 4.4% of GDP",
+   "Policy rate: not published by BIS for this country",
+   "NGN per USD (open.er-api.com, Mon, 07 Dec 2026): 1364"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "growth",
+   "inflation"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "KEN",
+  "country": "Kenya",
+  "group": "ceemea",
+  "headline": "Kenya\u2019s budget deficit set to widen to Sh1.23 trillion as borrowing rises in 2027/28",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "Kenya\u2019s budget deficit set to widen to Sh1.23 trillion as borrowing rises in 2027/28 (The Eastleigh Voice).",
+    "sources": [
+     "KEN-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Kenya\u2019s 2027/28 Budget Statement Projects a KSh1.23tn Deficit (https://streamlinefeed.co.ke/).",
+    "sources": [
+     "KEN-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Forex reserves dip Sh154bn on shilling, debt pressure (Business Daily).",
+    "sources": [
+     "KEN-3"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Kenya budget tracker: national, county and NG-CDF spending (chagua.co.ke).",
+    "sources": [
+     "KEN-4"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [],
+  "articles": [
+   {
+    "id": "KEN-1",
+    "title": "Kenya\u2019s budget deficit set to widen to Sh1.23 trillion as borrowing rises in 2027/28",
+    "publisher": "The Eastleigh Voice",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeFJ0NGZCdmZhZjU3M2hIeTQ2Y2NpaG4zZk5ZMnpVc3dkWmsycHFmc0swLWhCeEg2N0NzRTVjUlZOTFlXRVRZZ290ajZ0QWV3WkhhLU1sRG5FanZoVGtjdmJNOWxtcHc0NmljZE9BN05IU2VDMHRmclY1aEM0MWRTWEd5SVoxa085TEZ5bjlWUDNmQnktSFdZT1l5WVlSczZEVW05Q3VmanVqLVN3M0V3R08yeVdNVDB5WkdtVEJEOXlhSXVE?oc=5",
+    "score": 5.36
+   },
+   {
+    "id": "KEN-2",
+    "title": "Kenya\u2019s 2027/28 Budget Statement Projects a KSh1.23tn Deficit",
+    "publisher": "https://streamlinefeed.co.ke/",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjV5X01RLU1NY0FLcDNRd1l2dEpncGU3ME9DaEowTG1VTHFzUUxLRHU0enh6clppWGVtclNpdi1HckpxUlVzRG1BUFlOYlhDT25XNHl1bzRXTzl0eGItRm9Dd2FYT2UwSkdzQjl6eEkyNXhQVmtJNHhsSF9hSm9jSDhTM0l5dFZhSnJ5TGNHSGVMNHRYV2N3WTM1NEEyaVV4OGc?oc=5",
+    "score": 5.25
+   },
+   {
+    "id": "KEN-3",
+    "title": "Forex reserves dip Sh154bn on shilling, debt pressure",
+    "publisher": "Business Daily",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaWFNdmRDV3F2cGlLVjBwTm9DT3BINnVWUUg5MUVYNmh3VmhXUEdpQlE5UDQ3cVkxdjV3RGxJdW95ODZfWEtCQ2tISTB0YXg5Z0kwM2l1N2l0Zk9UQ1dRZkxkQ0NwSHJqN05rNzNVOC1Od2htMHpUUzJLaF9WbEJVelZPOHJ0ZUl3Q1l5X3RsLXh5R3dZQjJoalpzZV9ZOEFpWlktZndlSi1paDREY09WU3UwZ0hISUlRVnNn?oc=5",
+    "score": 4.97
+   },
+   {
+    "id": "KEN-4",
+    "title": "Kenya budget tracker: national, county and NG-CDF spending",
+    "publisher": "chagua.co.ke",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE02bjVWdk4wb0ZqOExqMHNiUC0wNEg0cnFXdkJhbGNDSnBOXzJSUGRieWlYRTQzaVZyY0hqZlVBVk8wQQ?oc=5",
+    "score": 2.86
+   },
+   {
+    "id": "KEN-5",
+    "title": "President issues Sh330M cheque to settle Murang\u2019a farmers debt",
+    "publisher": "Kenya News Agency",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUEh6Z2prUmg5SWNPTmZoQmpVQnVDbm9VbU4tNU9YcFBjMFpTUFJsWHk4RFNHelNueC15Qm1WRjM0M3E1by1GT182U0tTZ1I0NW1tX3FUZ01MMTBHc0w1VzBpWC04N3FPM2I0RDUtUGpadDM3RS1QblV5VmRlOUJSaExuRmQxZG5RSEFLRmJkWVNPS21Q?oc=5",
+    "score": 2.83
+   },
+   {
+    "id": "KEN-6",
+    "title": "Shekel Mobility Raises $40 Million in Debt to Lend More to African Car Dealers",
+    "publisher": "Tech Labari",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTTZXQjBOc3VvS1J3Mk5UTWZmMHRaN2l2RUNQd1pPNms5VGU2RzQ4V25OMGtCSHBIbjc1WEFGYUQwOXhvcGJhOENwejRwYWFfTGdhTFJIS0xaM29OdnZSRmZweUdMMHI5anJLWjE4Q29CWWhfbGZkaDB6NDl2WU1scWYxMmRzOEpNbE5XMkpiMEVhQ2U0cVh4MktLSW1nbWJvaVlZ?oc=5",
+    "score": 2.83
+   },
+   {
+    "id": "KEN-7",
+    "title": "Kenya Loses Ksh29.4B in Forex Reserves as Import Cover Drops",
+    "publisher": "Business Today Kenya",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EY3RMVndmN2t0RExQc1RUWG0zVXZKd3hNOTBzMGVWUWc0empDazFGeG1EWXMzNkMtWjBTTTVnSnVacUkzaHhKQzlUSEM4dnNiZ2R3T0FaRzVOTjNUSWlvU09aZk82cF9lZU56OVB3cWtjNGdHNVE?oc=5",
+    "score": 2.8
+   },
+   {
+    "id": "KEN-8",
+    "title": "Mahadi firms challenge Premier Bank's Sh5.9 billion debt claim and property sales",
+    "publisher": "https://streamlinefeed.co.ke/",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUldfZ2JkZU10ZmtRaGFqc094UXpPaTBWaEtNZGk2OXB6WU9uUEtvTjFiM0JTaXRfT2htdkpFUGlWbWhMWFFxdWt0RUFwQVg1dEFvSmF0dkhOd3dvNDdnZDZWNVVlLTUxQzROajlmM2NNZ3R5cVUzSlcwYWo1S1JtZG9LdU1odHJsZlctT2FSZ0owdUdFaFhTRTNZSlFuMkNNVnJRV0JxS2t6MmFmamVmSGN0NXk?oc=5",
+    "score": 2.8
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 4.5%",
+   "Real GDP growth 2027 (IMF WEO forecast): 4.7%",
+   "Inflation 2026 (IMF WEO forecast): 6.0%",
+   "Inflation 2027 (IMF WEO forecast): 5.0%",
+   "Govt debt 2026 (IMF WEO forecast): 72.9% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 73.8% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -6.6% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -6.1% of GDP",
+   "Current account 2026 (IMF WEO forecast): -4.5% of GDP",
+   "Current account 2027 (IMF WEO forecast): -4.1% of GDP",
+   "Policy rate: not published by BIS for this country",
+   "KES per USD (open.er-api.com, Mon, 07 Dec 2026): 130.2"
+  ],
+  "tags": [
+   "fiscal-policy",
+   "exchange-rates"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "iso3": "ZAF",
+  "country": "South Africa",
+  "group": "ceemea",
+  "headline": "10-year government bond yield fell 18bp to 8.76% since the last brief (OECD, monthly average).",
+  "method": "extractive",
+  "bullets": [
+   {
+    "text": "10-year government bond yield fell 18bp to 8.76% since the last brief (OECD, monthly average).",
+    "sources": [
+     "DATA"
+    ],
+    "flags": []
+   },
+   {
+    "text": "S&P lifts Telkom South Africa credit rating to BBB- with stable outlook (Telecompaper).",
+    "sources": [
+     "ZAF-1"
+    ],
+    "flags": []
+   },
+   {
+    "text": "Eskom welcomes S&P Global Ratings\u2019 upgrade (South African Government News Agency).",
+    "sources": [
+     "ZAF-2"
+    ],
+    "flags": []
+   },
+   {
+    "text": "S&P upgrades SA\u2019s Eskom credit rating as liquidity improves (Channel Africa).",
+    "sources": [
+     "ZAF-3"
+    ],
+    "flags": []
+   }
+  ],
+  "bond_angle": "",
+  "changes": [
+   "10-year government bond yield fell 18bp to 8.76% since the last brief (OECD, monthly average)."
+  ],
+  "articles": [
+   {
+    "id": "ZAF-1",
+    "title": "S&P lifts Telkom South Africa credit rating to BBB- with stable outlook",
+    "publisher": "Telecompaper",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnNWSXA5WWR4TXJZZkJ5M0xkSTlmRzQxeGhRRVQxWktsTzFmeE0zenNlNFFPYXhrZXVfdmtwWS1xUTVjMjVDSDhvdHRsVS0xd1RkVW5FNktsWWtqeFBrakRENjZLRmZoOVI1cUE2djE5cGdDVFBYRk5fRURWcEZ0dFNHb3pPbWlSTUhjQm1yT21rcnFRMGFPY1k3TjNrSC15QnJjZ05KbzRYQWwwdC13WHZB?oc=5",
+    "score": 7.43
+   },
+   {
+    "id": "ZAF-2",
+    "title": "Eskom welcomes S&P Global Ratings\u2019 upgrade",
+    "publisher": "South African Government News Agency",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSXZXelVBdXo5QnNOS2RPa2VIQnFBaE5WVDJ1ZkRReWNYdTNidzktUFlTNVMxNmRIX1ZNTUJtajJBRmE4T0lDUGItQUE5NVhFS3NlWjVpX0FaNy1tTS1HSGJXWVMyNnN0aGRxOW0tUTN4b2VPUjdhd3dib2FMRmVDZkI5b0V0dw?oc=5",
+    "score": 6.82
+   },
+   {
+    "id": "ZAF-3",
+    "title": "S&P upgrades SA\u2019s Eskom credit rating as liquidity improves",
+    "publisher": "Channel Africa",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGNKTmRlLVdXNHVHX3pqZl9ITDAzSHJCQnliaGZOd3RzbU85dWctel9yRW5OSDZTeWdMNXlCNHVfUk9LT2I1YjVRZnp0TzlyZXRzOTVKRGhGQmFrQ3ZUOEtmWVJEdjBfb3pXZXlFYkpWNVl1dDZ3aHFMeHVReE5FNkpmOFBZT1pJZ1ZINTdCVkhLbTlFaFZsNXprUlVSQUwzWGVhcDBXWmQ2ZVFkTlE?oc=5",
+    "score": 6.39
+   },
+   {
+    "id": "ZAF-4",
+    "title": "S&P raises Eskom\u2019s national-scale rating amid financial recovery",
+    "publisher": "IOL",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU0VrYUZ4bGlWaDdrODVMY3VYR29raUhPUFhwMXhSZ1FBX0hNdjhYMUw4blFyRFlsU0VmWXBLbFJkdHNpNmcyZjZCUkgwQVBaRDJKMlRGbkZfMVhqb201eXV4NWxXSkNmaEZEeUVpWWJ4ZEdqTGhfcGQzaGIyS0c4ZlFTcnF5NVpDaTZLUEl3MzlDSDcwZDdMU1E4MUVyQ2RuV2FTN00zQUo?oc=5",
+    "score": 6.35
+   },
+   {
+    "id": "ZAF-5",
+    "title": "S&P upgrades Eskom\u2019s national credit rating",
+    "publisher": "Windhoek Observer",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzeGdpbGR0OHl4bU5jU1pGYmtGVTVSdnpOa0lqWGNKazVub2gwVGsxNm5lUTh0OGw5ZXI2eDhoMHdYS0hMYXpvX3E3ci1OSGpZb0pUZERZOWhTWWsyTlVHQllIMldkaUhVY3NuYWhwOGdpQUYwT2I0?oc=5",
+    "score": 6.12
+   },
+   {
+    "id": "ZAF-6",
+    "title": "South African Reserves Fall to $69.92 Billion",
+    "publisher": "Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1c0eGZobEw5QzNaWXFBRDVxQl9LcG9VM0pxY1JlRlZ2TW04ZkU2THBEc2FHVTRoeUNPdnhHZmRCU2hnSlZmWWozUUNOMnhFS1dTOWNFOExQVkozX2U1eUtRM2dJUHI4ZTU4ZkNQSlByX1Frc1BEZ0d4LWdpdmNYNDctUU9tMjRBVnZsNjlB?oc=5",
+    "score": 2.78
+   },
+   {
+    "id": "ZAF-7",
+    "title": "South African rand steady as reserves fall ahead of economic data-heavy week",
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSVEyNFdGVVV4blFuLUQ5S25aNmhrYWlnT0ZzU1V1VnBfRE40RXpQYzNSVkRlaE9kMFNKN2o2ck9LRENmWGxSaExJdXEyN0F2aE12MHFGaG9MMzY1MlA1cnRXVzRIQTZmbHc5a1U4LWQ2LVVuVzdTVmJuR1ZYbUN2UDFkbmk1cXpzdXZoX2JMazE4cUN4NjNHRDlIMXBDR3RTUjQ3ejBRLWF2Vml3NWlwbEd3YXFhUy1selFLNS1yWVZKQVBQZ0tneUpEMXpKd2dwZUpMbkJJOHlKbUgwdWVR?oc=5",
+    "score": 2.73
+   },
+   {
+    "id": "ZAF-8",
+    "title": "CHRIS HATTINGH | Fixed investment needs more than a bigger state budget",
+    "publisher": "Business Day",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSFJlMTNHSmpwb0JvakNlQ05YdjVrajF3dWw0cVFmdHFibmMxQm1VQ3pEeVpwS0ljQ2o2dE1LN0ZkLTY1VlpkNklVakRjYUNuV0RIWkdtTjFBcGtEanpscEY1ME5BTVpLc0otWG9ERmp1ZUNSWE1nRF9KYVNERUxyeUt1QUZYUi1KNndPaWRETzFSTkpKa1ViZ1FTNDBoSE9YcGZSWGZrUk51QnVJMTEzbml4STRyVHRKcWRZ?oc=5",
+    "score": 2.61
+   }
+  ],
+  "lines": [
+   "Real GDP growth 2026 (IMF WEO forecast): 1.0%",
+   "Real GDP growth 2027 (IMF WEO forecast): 1.3%",
+   "Inflation 2026 (IMF WEO forecast): 4.4%",
+   "Inflation 2027 (IMF WEO forecast): 3.9%",
+   "Govt debt 2026 (IMF WEO forecast): 78.0% of GDP",
+   "Govt debt 2027 (IMF WEO forecast): 78.1% of GDP",
+   "Fiscal balance 2026 (IMF WEO forecast): -4.4% of GDP",
+   "Fiscal balance 2027 (IMF WEO forecast): -3.9% of GDP",
+   "Current account 2026 (IMF WEO forecast): -0.7% of GDP",
+   "Current account 2027 (IMF WEO forecast): -0.9% of GDP",
+   "Policy rate (BIS, 2026-11): 7.25%",
+   "ZAR per USD (open.er-api.com, Mon, 07 Dec 2026): 17.43",
+   "10-year government bond yield (OECD, monthly average, 2026-11): 8.76%",
+   "Consumer prices, all items, year-on-year (OECD, 2026-10): 5.0%",
+   "Consumer prices, food, year-on-year (OECD, 2026-10): 1.1%"
+  ],
+  "tags": [
+   "financial-markets",
+   "monetary-policy"
+  ]
+ }
+]
