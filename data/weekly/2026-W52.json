@@ -1,0 +1,115 @@
+{
+ "week": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "run_date": "2026-12-25",
+ "stories": [
+  {
+   "item": "W1",
+   "country": "United States",
+   "iso3": "USA",
+   "date": "2026-12-25",
+   "title": "US Treasury yields hold elevated above 5% as inflation surprises fuel rate-hike expectations",
+   "what_happened": "The 10-year Treasury yield rose 18 bps to 5.04% as investors reassess inflation and sovereign debt levels. Recent US inflation data has spurred market expectations of a potential Federal Reserve interest rate hike in January and into 2027.",
+   "concept": "monetary-policy",
+   "explanation": "",
+   "sources": [
+    {
+     "id": "USA-1",
+     "title": "US Treasury Yields Remain Elevated as Bond Investors Reassess Inflation and Debt",
+     "publisher": "kalkine.ca",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMHZmVTNJdjd4Y242SGpuQlNVTGZJMndpRlV6OXV4SVpvQ3lYVUVNNGQxSlRpeWdmS3R5OVJHR08yd25NeUxVRkMzWWpERUdScFhUVnN4dGwydDF1TmpPbjc4bHc1QzFoQWZ0U1RmSFp1MkdhMFpTSG9nZ05YMUxDcjFFdHdLbXprRmI1LTZmalJOcTFBdDVXVU1UUGtTT3pKbFp2d216OERmTV9Sd3pHTlIzLXFWeXJnYVE?oc=5",
+     "score": 8.39
+    },
+    {
+     "id": "USA-2",
+     "title": "US inflation data raises prospect of January interest rate hike",
+     "publisher": "Scottish Financial News",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMV93SlBhVFBETDREU0FLbDJCcUp6UTNGaHBldEpsWG94akFLNllxNTM3R2NobFZYZUZFOEJVZWxRdVhqblN3eFl2S2w4cWRuaHlMZ2VRZWZSWmNDLWxrV1VleGJWanJBOGhBWEFiVW1NazA5Z3otNjcyejh5OS1KNDlNM1gzcm1HeWtiQWczb09BcWhURkNFVnlZLUJJT1VoaW9FSHNLQ2pRNy15SF9N?oc=5",
+     "score": 7.81
+    },
+    {
+     "id": "USA-3",
+     "title": "US Inflation Surprise Keeps Federal Reserve Rate Hike Expectations in Focus for 2027",
+     "publisher": "kalkine.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVJBZFRGeVFuVjd1MWhyU0x2dS1FNHdGalpKdHQyUGc3d0YyamtsSHZzSU0wUnBNTTdocmd4WEtDNUE0bUF0TS1CT1RjcDFueTFnbnQ4VHI4cFAyektteHRoSVkyS2t0NS1ZZGNLdXlzbjBvenJIY0FtVTBnUGE1ZEdudkFFWlNUcm5zaF9wWElrWGFjbFFFU0syTlR3T0dWTzRJYUQ4QXdGc3ZwUmdpN1N2SVpfUnhJemx5dC1YX29Kdw?oc=5",
+     "score": 5.94
+    }
+   ],
+   "flags": [],
+   "method": "extractive"
+  },
+  {
+   "item": "W2",
+   "country": "Japan",
+   "iso3": "JPN",
+   "date": "2026-12-25",
+   "title": "Tokyo inflation accelerates to 3.1%, heightening expectations for Bank of Japan rate hikes",
+   "what_happened": "Tokyo core inflation accelerated to 3.1%, the highest level of the year, keeping Bank of Japan rate hikes in view with reports suggesting a potential March move. Persistent services inflation and central bank projections of AI demand adding to price pressures continue to fuel expectations of further rate increases, raising Japan's debt burden.",
+   "concept": "monetary-policy",
+   "explanation": "",
+   "sources": [
+    {
+     "id": "JPN-1",
+     "title": "Japan bond yields steady as government plans unchanged debt issuance",
+     "publisher": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdFQtUGliSGdoRWRDV2N2T2wxcGdlQ2dZUXd3cFdzdjYxblRBRlU5R3ZLREtSSnFTYUdQSEdLNy1XM3hVcTlDSy05djZYbVQ1VmlxQ245OE43a1VxRG9HLTFGOGxrRy1WV2RUNDUwbTFET0o4Q1EzMFBzR21lQmtzcjlNc2Qxcl9pVFpyNkJNSTJxeDBPTURNYXdsdTlVcV9BUEtKNlM4T05xRlZ4Tkc5bVp2T3J3RC12Rk5ZcHNkRHlGbVk3T0JvcEFxNlp4djdaSE11MnVhZ0FsZURaWlHSAeMBQVVfeXFMTUMxY1dfblRUVHAtbmlhdk1URzJTNHFTNnpvSTlNdmQ4ejM1dzRhRy1oODBISzJGdndjZE9OV2psMjA4UjRmNVJCTXNEYWh4WFNYX3ZCLUpHVEZEREl0Qm90Y1JsMlAwM2NEak94SmU4WHJEQnBUUFVENE9lR2dOY2VVUE9VZjBqUEZRTWhoc0d1TVFTWjBlWHFwVlhEMHFYUU1LU01BbkFvUWY1NEllM1lpaHhxbXJZYWRpeHpjMDhaWmZjbVBDTmVaM3RnR0Rsd3MtWFRwVGRTc244TEdGVXl2U2c?oc=5",
+     "score": 8.15
+    },
+    {
+     "id": "JPN-2",
+     "title": "Tokyo Inflation Hits 3.1%, Highest of the Year; BOJ Weighs March Rate Hike",
+     "publisher": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmZk5nc0N4aTBEakk0S0tDQkNyd2pURW53SnlKczF3YVpWejdVbmZkX2dsNENKT3Zzak1qbFhhM18xcnZJeGloekc5NjkteFljOTRTc1R3QmswRU1wdkFmN0RyTTNNNnJoaTducDl4X2doQ2xoYVE?oc=5",
+     "score": 5.94
+    },
+    {
+     "id": "JPN-3",
+     "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+     "publisher": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTA0ZG5vLU84eEpCODYtVkowZlk1bFE1aTNzakdpZTUtLXdaTzlQYThtajZERHdnRnRZM1R0MjgzVlRMWGVRQkxLOERZVVlmYUtUWGNDWVpnMkdfcS1UaWMwNGdHTWYwMVd1Q1JWeXQ4Ym4wV1cwN1RZdGZXeXk0dkZ6V3RKbzFR?oc=5",
+     "score": 5.75
+    }
+   ],
+   "flags": [],
+   "method": "extractive"
+  },
+  {
+   "item": "W3",
+   "country": "Egypt",
+   "iso3": "EGY",
+   "date": "2026-12-25",
+   "title": "Egypt holds rates at 20% and unveils post-IMF debt reduction targets",
+   "what_happened": "Egypt's central bank held key policy rates at 20% amid persistent inflation risks. The government unveiled a post-IMF economic transformation programme targeting external debt at 11.6% of GDP and cutting public debt to 69.5% or below 70% of GDP by 2030.",
+   "concept": "fiscal-policy",
+   "explanation": "",
+   "sources": [
+    {
+     "id": "EGY-1",
+     "title": "Economic Transformation Programme Sets External Debt Target at 11.6% of GDP by 2030",
+     "publisher": "Sada Elbalad English",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbXkwUDNSUEU1UUZMc0FhSmZLSVFkU21EWHFwSlRpVkV6bTlYcmZFWkN1ZWp5NTMtUXVWVG83VlVEajg0SldkeW5BdGRwSFdCN1Ffb0s5S2xfVjlib3QtY3pVQ3lXY0NPVFFWX0d1TTkxSVFSTGQ4X1V2dl9fbVNTR3pLd2k4SlcySXBZcUdKaWVpZEFfQzJWX1hpb2J5bW8?oc=5",
+     "score": 6.32
+    },
+    {
+     "id": "EGY-2",
+     "title": "Iraq\u2019s Central Bank Lifts Foreign Currency Restrictions on Three Banks",
+     "publisher": "Sada Elbalad English",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNczNGR2FaMGJHVndfeGM5UkhrZlY1YUpDVzEyTmZOVXhueDNlaVMxZkpLLUk5dmdCRWxXTGI2bXJ2SnVVS2ZJVmZqakJGOU02ekM0bjkyalRjRThaaWpTTUNtNXZiSTM2SXpHczRDcU8ycExmRUdCTHVubXMtRDQ3azhKSzdaQk5qalBfZmJGSQ?oc=5",
+     "score": 4.85
+    },
+    {
+     "id": "EGY-3",
+     "title": "Egypt's Central Bank Holds Key Rates at 20% Amid Inflation Risks",
+     "publisher": "Garowe Online",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeEJXODBBcFVOOExtU1BBaVlqWHpmUmZPMmFvcWFxTk91VHhncEZJek9CaW9UODNxRzRSS01VY1RoakZEa3VLT3ByV3d1TjE4SDR0Vkcxelpfb1o2a01zN2VicDVvNkJZVzk2eUdJanladUFKNXdxT2NDRUZ3WTcxR21kS3VkdVU5MHFfZ3R5TDY3R3dfb3A3WF9jdF9LUzhpWmtHTmMyV3YwUUlyd0VCcg?oc=5",
+     "score": 4.71
+    }
+   ],
+   "flags": [],
+   "method": "extractive"
+  }
+ ],
+ "note": "Model step failed (BusyError: HTTP 503 after retries: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently exp); showing computed selection.",
+ "count": 16
+}
